@@ -26,19 +26,14 @@ a{color:var(--ver)}
 .sitenav a.link.active{background:var(--indigo);color:#fff}
 @media(max-width:600px){.sitenav ul{margin-left:0;width:100%}.sitenav .brand{font-size:18px}}
 
-/* Hero (itinerary page) */
-.top{background:var(--indigo);color:#f2f4fb;padding:clamp(20px,4vw,40px) max(5vw,16px) 0}
-.top h1{font-size:clamp(32px,6vw,48px)}
-.top p{margin:6px 0 18px;color:#c9d0e6}
-.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-width:thin}
-.gal figure{flex:0 0 min(86%,520px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:#101a38;position:relative}
-.gal svg,.gal img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
-.gal figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,16,36,.6);padding:3px 9px;border-radius:20px}
-.galbar{display:flex;gap:8px;align-items:center;padding-bottom:20px;flex-wrap:wrap}
-.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;font:600 15px "Noto Sans",sans-serif;cursor:pointer}
+/* Buttons (pager, etc) */
+.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Noto Sans",sans-serif;cursor:pointer}
 .btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--ver);outline-offset:2px}
-label.btn{display:inline-flex;align-items:center}
-.galbar small{color:#c9d0e6;font-size:13px}
+
+/* Per-day illustration (itinerary) */
+.dayart{margin:0 0 20px;border-radius:14px;overflow:hidden;background:#101a38;position:relative}
+.dayart svg,.dayart img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.dayart figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,16,36,.6);padding:3px 9px;border-radius:20px}
 
 /* Topic page hero (shorter, no gallery) */
 .topichero{background:var(--indigo);color:#f2f4fb;padding:clamp(24px,5vw,56px) max(5vw,16px)}
