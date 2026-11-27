@@ -41,6 +41,9 @@ a{color:var(--ver)}
 .topichero .kicker{color:#c9d0e6;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
 .topichero h1{font-size:clamp(30px,5.5vw,44px)}
 .topichero p.lede{color:#c9d0e6;margin:12px 0 0;max-width:62ch}
+.topichero.tight{padding:clamp(14px,2.5vw,22px) max(5vw,16px)}
+.topichero.tight h1{font-size:clamp(22px,3.5vw,30px)}
+.topichero.tight .kicker{margin:0 0 4px}
 
 /* Day tabs (itinerary) */
 nav.daynav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
