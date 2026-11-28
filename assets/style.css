@@ -164,6 +164,20 @@ footer{color:var(--soft);font-size:13px;text-align:center;padding:0 16px 40px}
 @keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(460px)}}
 @media(prefers-reduced-motion:reduce){.snow circle{animation:none}}
 
+/* To-do page */
+.todo-group{margin:28px 0 0}
+.todo-group:first-child{margin-top:8px}
+.todo-group h2{font-size:clamp(20px,3.5vw,24px);color:var(--ink);margin:0 0 12px}
+.todo-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.todo{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.todo label{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;cursor:pointer;min-height:44px}
+.todo input[type=checkbox]{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ok);cursor:pointer}
+.todo .t{display:block;font-weight:600;color:var(--ink);font-size:16px;line-height:1.35}
+.todo .d{display:block;color:var(--soft);font-size:14px;margin-top:4px;line-height:1.5}
+.todo.done .t{color:var(--soft);text-decoration:line-through;text-decoration-color:var(--soft);text-decoration-thickness:1px}
+.todo.done .d{opacity:.65}
+.todo.done{opacity:.85}
+
 /* Phone */
 @media(max-width:600px){
 .step{grid-template-columns:3.6em minmax(0,1fr);gap:0 10px}
