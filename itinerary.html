@@ -10,7 +10,10 @@
 </head>
 <body>
 <div class="sitenav"><div class="wrap">
-<a class="brand" href="./">Japan Winter 2027</a>
+<a class="brand" href="./">
+<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="var(--ver)"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="16" y1="7.5" x2="16" y2="24.5"/><line x1="7.5" y1="16" x2="24.5" y2="16"/><line x1="10" y1="10" x2="22" y2="22"/><line x1="22" y1="10" x2="10" y2="22"/></g><circle cx="16" cy="16" r="2.2" fill="#fff"/></svg></span>
+<span class="brand-text"><span>Japan Winter</span><span>2027</span></span>
+</a>
 <ul>
 <li><a class="link active" href="itinerary.html">Itinerary</a></li>
 <li><a class="link" href="food.html">Food</a></li>
@@ -25,7 +28,268 @@
 </div></header>
 <nav class="daynav"><div class="tabs" id="tabs" role="tablist" aria-label="Days"></div></nav>
 <main id="day" aria-live="polite"></main>
-<footer>Facts checked 26 to 27 Nov 2026. Opening hours change, so check Instagram or Google before you go. Nothing is booked unless it says so.</footer>
+<footer>Facts checked 28 Nov 2026. Opening hours change, so check Instagram or Google before you go. Nothing is booked unless it says so.</footer>
+<script>
+{
+const T={d:["Celiac: dedicated","d"],c:["Celiac: careful","c"],a:["Celiac: ask","c"],b:["Both of you","b"],v:["Vegetarian",""],x:["Not for Lisa",""],k:["Coffee",""]};
+const map=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const DAYS=[
+{id:"day-0",tab:"Fri 29 Jan",short:"Fly",where:"Geneva to Tokyo",title:"Day 0 · Up and away",lede:"Two Lufthansa flights, business class, landing at Haneda the next morning.",
+hotel:"On the plane",
+note:"<strong>Before you go:</strong> online check-in opens 23 hours before departure. Japan needs Advance Passenger Information, so fill it in at check-in. Ask Lufthansa for a gluten-free meal for Lisa and a vegetarian meal for Kalindi in Manage booking, and pack safe snacks in case.",
+steps:[
+{t:"09:25",h:"LH2383 Geneva to Munich",p:"Geneva T1, lands Munich T2 at 10:35. 2h 20m to connect."},
+{t:"12:55",h:"LH714 Munich to Tokyo Haneda",p:"Munich T2 to Haneda T3, arriving Sat 30 Jan at 09:15. Sleep as much as you can."},
+]},
+{id:"day-1",tab:"Sat 30 Jan",short:"Tokyo",where:"Tokyo · Ginza",title:"Day 1 · Soft landing",lede:"Nothing to rush. Coffee, an easy lunch, a slow wander through Ginza and an early night.",
+hotel:"Solaria Nishitetsu Hotel Ginza · booked",
+steps:[
+{t:"09:15",h:"Land at Haneda, Terminal 3",p:"Immigration, bags, then cash and an IC travel card (Suica or Pasmo) for trains and konbini."},
+{t:"10:30",h:"Taxi to Ginza",p:"About 30 to 40 minutes depending on traffic. Taxis take cards. The airport limousine bus is the alternative, about 45 to 70 minutes, with staff loading your bags."},
+{t:"11:15",h:"Drop bags at Solaria",p:"Rooms open around 15:00. Freshen up, then head out on foot."},
+{t:"11:30",h:"First coffee",p:"Pick one, all walkable.",opts:[
+{n:"Bongen Coffee",d:"Specialty, highly rated, in the backstreets toward Tsukiji.",tags:["k"],q:"Bongen Coffee Ginza"},
+{n:"Geshary Coffee",d:"Serves only Gesha beans. A short walk away in Hibiya.",tags:["k"],q:"Geshary Coffee Hibiya"},
+{n:"METoA Cafe & Kitchen",d:"Australian-style specialty cafe in Ginza.",tags:["k"],q:"METoA Cafe Kitchen Ginza"}]},
+{t:"12:30",h:"Easy lunch",p:"FANCL is the safest first meal of the trip.",opts:[
+{n:"FANCL Brown Rice Meals",d:"Whole kitchen gluten-free. Weekday lunch has a vegan plate set. 1 min from Ginza Station exit A4. Lunch 11:30 to 16:00.",tags:["d","b"],q:"FANCL Ginza Square"},
+{n:"Soranoiro Nippon",d:"Gluten-free shio ramen with brown rice noodles, and vegan ramen. Tokyo Station Ramen Street, about 1 km. Expect a queue.",tags:["c","b"],q:"Soranoiro Nippon Tokyo Station"}]},
+{t:"14:00",h:"Slow afternoon",p:"Choose by energy.",opts:[
+{n:"Washi papermaking at Ozu Washi",d:"Tokyo's washi house since 1653, in Nihonbashi. About 45 minutes, you take your sheet home the same day. Book ahead.",tags:[],q:"Ozu Washi Nihonbashi",u:"https://www.gotokyo.org/en/workshop/sd037/index.html"},
+{n:"Ginza wander",d:"Stationery, paper and craft shops for a first look; the big shopping day is at the end of the trip (from Kuramae).",tags:[],q:"Ginza stationery shop"},
+{n:"Shimokitazawa Tengu Festival",d:"Setsubun parade. 2027 dates aren't confirmed, so check before going.",tags:[],q:"Shimokitazawa"}]},
+{t:"15:00",h:"Check in and rest",p:"Bath, nap, unpack only what you need: you leave for the mountains tomorrow."},
+{t:"18:30",h:"Dinner",p:"All need booking ahead.",opts:[
+{n:"Ain Soph Ginza",d:"Plant-based Japanese with gluten-free dishes. Dinner from 18:00 is the menu reviewers rate highest. Some cross-contact risk noted.",tags:["c","b"],q:"Ain Soph Ginza"},
+{n:"Gluten Free Kushiage Su",d:"Whole kitchen gluten-free. Six-seat counter, seasonal fried skewers, everyone starts at 19:00. Book via TableCheck. Seafood-heavy, vegetarian not confirmed.",tags:["d","x"],q:"Gluten Free Kushiage Su Ginza"},
+{n:"Faro",d:"Fine dining with a vegan tasting menu that needs an advance reservation. Kalindi's special dinner.",tags:["v"],q:"Faro Shiseido Building Ginza",u:"https://guide.michelin.com/rs/en/tokyo-region/tokyo/restaurant/faro-1194154"}]},
+{t:"21:00",h:"Early night",p:"Jet lag is real. Tomorrow is a travel day."}]},
+{id:"day-2",tab:"Sun 31 Jan",short:"To Shibu",where:"Tokyo to Shibu Onsen, via Obuse",title:"Day 2 · Through Obuse to Shibu",lede:"Shinkansen to Nagano, a quiet morning in the storehouse town of Obuse, then on to Shibu Onsen and dinner at Masuya.",
+hotel:"Wafu-no-Yado Masuya, Shibu Onsen · booked",
+note:"<strong>Lunch for Lisa:</strong> Obuse's cafes are not verified for gluten-free. Pack her safe food from Tokyo. Masuya's dinner is booked and covers celiac and vegetarian.",
+steps:[
+{t:"08:00",h:"Coffee and checkout",p:"Grab coffee near Solaria, then a short taxi to Tokyo Station (about 1 km)."},
+{t:"09:00",h:"Hokuriku Shinkansen to Nagano",p:"About 80 minutes, roughly hourly. Reserve seats. Watch the fields turn white after Takasaki."},
+{t:"10:30",h:"Nagaden to Obuse",p:"Local train from Nagano Station to Obuse, about 25 minutes. Leave bags in the station lockers."},
+{t:"11:00",h:"Obuse by day",p:"Old storehouse streets, sake breweries, chestnut sweets (Obuse is famous for them), and the small Hokusai Museum. Easy walking.",opts:[
+{n:"Obuse walking map",d:"Old town, museums and sake streets.",tags:[],q:"Obuse Nagano",u:"https://www.town.obuse.nagano.jp/english/"}]},
+{t:"15:00",h:"Nagaden to Yudanaka",p:"About 45 minutes. Then Masuya's free shuttle (ask the inn) or a short taxi to Shibu."},
+{t:"16:30",h:"Check in at Masuya",p:"Wafu-no-Yado Masuya, Hirao 2296, Yamanouchi. 9.4 on Booking.com from 801 reviews. Private baths you can book; large baths are single-sex. Masuya is just outside Shibu proper, so no public-bath key, but the inn's own baths are the selling point."},
+{t:"18:30",h:"Dinner at Masuya",p:"Celiac-safe and vegetarian meals confirmed on request (write it in the booking notes and bring Lisa's allergy card)."}]},
+{id:"day-3",tab:"Mon 1 Feb",short:"Monkeys",where:"Shibu · Jigokudani",title:"Day 3 · Snow monkeys",lede:"The macaques are minutes from Masuya. Morning in the steam, afternoon in the beech forest or at rest.",
+hotel:"Masuya · booked",
+note:"<strong>Book first:</strong> Jigokudani uses timed-entry tickets online for winter 2026-27. Ask Masuya about their free shuttle to the park trailhead.",
+steps:[
+{t:"08:00",h:"Breakfast at Masuya",p:""},
+{t:"09:30",h:"To the snow monkey trailhead",p:"Two short ways from Shibu.",opts:[
+{n:"Masuya shuttle",d:"Free for guests to the park trailhead. Check times at check-in.",tags:[],q:"Jigokudani Monkey Park"},
+{n:"Public bus",d:"Shibu to the Snow Monkey Park stop, about 5 minutes. No reservation needed.",tags:[],q:"Jigokudani Monkey Park"}]},
+{t:"10:00",h:"Forest walk to the park",p:"About 30 to 40 minutes on a wide, icy path through tall cedars. Wear microspikes or rent crampons at the trailhead."},
+{t:"10:45",h:"The monkeys",p:"Stand back, no food, no touching, no staring them down. Enza Cafe at the trailhead has good coffee; its food isn't checked for Lisa, so bring hers."},
+{t:"13:30",h:"Afternoon · pick one",p:"",opts:[
+{n:"Guided snowshoe in Shiga Kogen",d:"Bus from Yudanaka to Shiga Kogen, about 30 minutes. English tours late Dec to late Mar, beginners fine.",tags:[],q:"Shiga Kogen snowshoe",u:"https://visitor-center.shigakogen.gr.jp/english/guide_winter"},
+{n:"Rest at Masuya",d:"Book a private bath, read, nap. Nine-bath crawl of Shibu is simple and the baths are small; Masuya's own are the better soak."},
+{n:"Korakukan day bath",d:"Rustic bath near the monkeys, 12:00 to 15:30, about ¥1,500.",tags:[],q:"Korakukan Jigokudani"}]},
+{t:"18:30",h:"Dinner at Masuya",p:""}]},
+{id:"day-4",tab:"Tue 2 Feb",short:"On west",where:"Shibu to Kanazawa",title:"Day 4 · On to Kanazawa",lede:"The open night: arrive in Kanazawa a day early, or detour to Yamanaka Onsen.",
+hotel:"Kanazawa (TBD) or Yamanaka Onsen",
+note:"<strong>Open:</strong> this night isn't booked yet. Kanazawa gives you the strongest food and crafts stop a night early. Yamanaka is a small hot spring town near Komatsu Airport with an old public bath (Kikunoyu) and lacquer crafts.",
+steps:[
+{t:"09:00",h:"Checkout and shuttle to Yudanaka",p:"Masuya's shuttle to Yudanaka Station."},
+{t:"10:00",h:"Train Yudanaka to Nagano",p:"Nagaden Limited Express, about 45 minutes."},
+{t:"11:30",h:"Hokuriku Shinkansen Nagano to Kanazawa",p:"Hakutaka, about 1h05. For Yamanaka, ride to Kaga Onsen Station, then bus about 25 minutes."},
+{t:"14:00",h:"Arrive",p:"",opts:[
+{n:"Kanazawa",d:"Drop bags centrally (Korinbo or near Omicho). Coffee, slow wander, teahouse district at dusk.",tags:[],q:"Kanazawa Station"},
+{n:"Yamanaka Onsen",d:"Kikunoyu public bath (separate buildings for men and women), lacquer shops, Kakusenkei gorge walk when dry.",tags:[],q:"Yamanaka Onsen"}]},
+{t:"19:00",h:"Dinner",p:"If Kanazawa, book one of tomorrow's picks (Love For All, Aashirwad) a night early."}]},
+{id:"day-5",tab:"Wed 3 Feb",short:"Setsubun",where:"Kanazawa",title:"Day 5 · Setsubun and teahouses",lede:"Bean throwing at Utasu Shrine right next to Higashi Chaya, and the teahouse lanes lit at dusk.",
+hotel:"Kanazawa · TBD",
+note:"<strong>Setsubun:</strong> 3 February is the festival that marks the end of winter. The ritual is at Utasu Shrine, just beside the Higashi Chaya district.",
+steps:[
+{t:"09:00",h:"Coffee and breakfast",p:"",opts:[
+{n:"Nonstop Coffee Stand & Roastery",d:"Tiny stand near Higashi Chaya. Hand drip served in wine glasses.",tags:["k"],q:"Nonstop Coffee Stand Kanazawa"},
+{n:"Cafe Tamon",d:"Rice-flour pancakes reported safe for celiacs, in the teahouse district.",tags:["c"],q:"Cafe Tamon Kanazawa"}]},
+{t:"11:00",h:"Omicho Market",p:"Covered market, good for a walk even without eating. Fruit, pickles, tea."},
+{t:"16:00",h:"Setsubun at Utasu Shrine",p:"Bean throwing to chase away bad luck, right next to Higashi Chaya.",opts:[
+{n:"Kanazawa February events",d:"Festival details and times.",tags:[],q:"Utasu Shrine Kanazawa",u:"https://www.magical-trip.com/media/kanazawa-events-february-2026-winter-illuminations-traditional-festivals-geiko-shows-art-exhibitions/"}]},
+{t:"17:30",h:"Higashi Chaya at dusk",p:"Lanterns on, wooden lattices, snow on the eaves."},
+{t:"19:00",h:"Dinner",p:"The strongest food stop of the trip. Book both.",opts:[
+{n:"Love For All",d:"Dedicated gluten-free, almost all vegetarian and vegan. Probably your best shared dinner of the trip. Hours can change, check Instagram.",tags:["d","b"],q:"Love For All Kanazawa",u:"https://www.atly.com/gluten-free/location/LoveForAll"},
+{n:"Aashirwad",d:"Indian. Trained staff, low cross-contact risk on Atly, big vegetarian menu. Reserve.",tags:["c","b"],q:"Aashirwad Kanazawa",u:"https://www.atly.com/gluten-free/location/Aashirwad"}]}]},
+{id:"day-6",tab:"Thu 4 Feb",short:"Crafts",where:"Kanazawa",title:"Day 6 · Gold, gardens and tea",lede:"Kenroku-en in its winter rope cones, tea in a garden teahouse, and an afternoon with your hands in a craft.",
+hotel:"Kanazawa · TBD",
+note:"<strong>One gold craft:</strong> gold leaf and kintsugi both use gold. Pick one for today. A quieter alternative, the D.T. Suzuki Museum's water-mirror garden, is on the Alternatives page.",
+steps:[
+{t:"08:30",h:"Coffee",p:"Kanazawa's best roasters.",opts:[
+{n:"Townsfolk Coffee",d:"Light roasts by a barista trained in Denmark, near Omicho Market. Top pick.",tags:["k"],q:"Townsfolk Coffee Kanazawa"},
+{n:"Kanazawaya Coffee Head Office",d:"Roastery just outside the castle's north gate.",tags:["k"],q:"Kanazawaya Coffee Shop Head Office"}]},
+{t:"09:30",h:"Kenroku-en and tea",p:"The pines are tied up with yukitsuri ropes against the snow. Stop for tea in a garden teahouse.",opts:[
+{n:"Kanazawa in winter",d:"Garden, castle and winter sights.",tags:[],q:"Kenrokuen",u:"https://visitkanazawa.jp/en/feature/detail_238.html"}]},
+{t:"12:30",h:"Lunch",p:"Both safe for Lisa.",opts:[
+{n:"Shirom Creperie",d:"100% gluten-free galettes and crepes. Small, owner-run.",tags:["d"],q:"Shirom Creperie Kanazawa",u:"https://www.glutoapp.com/en/place/37789/shirom-creperie"},
+{n:"Cafe Tamon",d:"Rice-flour pancakes, in the teahouse district.",tags:["c"],q:"Cafe Tamon Kanazawa"}]},
+{t:"14:00",h:"Craft afternoon",p:"Pick one.",opts:[
+{n:"Gold leaf at Hakuza",d:"With a master artisan. Kanazawa makes almost all of Japan's gold leaf.",tags:[],q:"Hakuza Kanazawa",u:"https://visitkanazawa.jp/en/activities/detail_2384.html"},
+{n:"Gold leaf at Higashi Chaya, with matcha",d:"In the teahouse district.",tags:[],q:"Higashi Chaya Kanazawa",u:"https://visitkanazawa.jp/en/activities/detail_1691.html"},
+{n:"Kintsugi with Rin Kiyose",d:"Fourth generation of a Kaga maki-e lacquer family. Private, about 75 minutes, English.",tags:[],q:"IN KANAZAWA HOUSE",u:"https://www.japan.travel/en/experiences-in-japan/5956/"},
+{n:"Wagashi making",d:"Near Kenroku-en. Check the sweets are wheat-free before Lisa eats them.",tags:[],q:"Kenrokuen",u:"https://visitkanazawa.jp/en/activities/detail_822.html"},
+{n:"Mizuhiki cord knots",d:"At Tsuda Mizuhiki Orikata, where the craft started.",tags:[],q:"Tsuda Mizuhiki Orikata",u:"https://visitkanazawa.jp/en/trip-ideas/detail_403.html"}]},
+{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
+{n:"Kanazawa Temakizushi Coil",d:"Build-your-own hand rolls with gluten-free soy sauce. Swap out the wheat tempura and check sauces.",tags:["a","b"],q:"Kanazawa Temakizushi Coil"},
+{n:"Osushi to Genshiyaki Nakamura",d:"Izakaya that cooks with gluten-free in mind, near the station. Thursday works, it closes Wednesdays.",tags:["a"],q:"Osushi to Genshiyaki Nakamura Kanazawa"},
+{n:"Takano",d:"Macrobiotic vegan Japanese with vegetables from its own farm. A bit outside the centre.",tags:["v"],q:"Takano Kanazawa macrobiotic"}]}]},
+{id:"day-7",tab:"Fri 5 Feb",short:"Fly north",where:"Kanazawa to Niseko",title:"Day 7 · Up to Hokkaido",lede:"Bus, plane and ski bus to Hirafu, arriving in late afternoon at the foot of Mt Yotei.",
+hotel:"Q Fox GMG Hotel, Hirafu · booked",
+note:"<strong>Food warning:</strong> Niseko is the hardest stop for celiac. Book Lisa's dinners ahead. The Resort Liner bus needs a reservation.",
+steps:[
+{t:"09:00",h:"Bus to Komatsu Airport",p:"Limousine bus from Kanazawa Station West Gate, stop 3. About 40 minutes."},
+{t:"11:20",h:"ANA NH1173 Komatsu to New Chitose",p:"Lands 12:50. Backup: NH1175 at 14:20, landing 15:50."},
+{t:"13:50",h:"Hokkaido Resort Liner to Hirafu",p:"From the domestic terminal, arriving at Hirafu Welcome Center 16:45. If the flight is late, the 15:50 bus arrives 18:45. With the backup flight, take the 17:50 bus, arriving 20:45."},
+{t:"17:00",h:"Check in at Q Fox GMG",p:"Lower Hirafu, walkable to the intersection and The Barn. Private bathroom, full kitchen (Lisa can cook safe breakfasts). Free Hirafu shuttle until 20:00, 22:00 on peak dates."},
+{t:"18:30",h:"Evening onsen · optional",p:"Yukoro Onsen is walkable in lower Hirafu; open-air bath on each floor, Mt Yotei view from the upper floor."},
+{t:"19:30",h:"Dinner",p:"Book ahead.",opts:[
+{n:"The Barn by Odin",d:"French bistro with Hokkaido produce. Trained staff; celiacs report the chef fried potatoes separately. Lisa's best everyday dinner in Hirafu.",tags:["c"],q:"The Barn by Odin Niseko"},
+{n:"Taj Mahal Hirafu",d:"Indian, listed gluten-free, vegetarian and vegan. Winter hours not confirmed yet.",tags:["a","b"],q:"Taj Mahal Hirafu"},
+{n:"Kougetsu",d:"Izakaya with clearly marked vegan dishes. Bookings fill months ahead.",tags:["v"],q:"Kougetsu Niseko"}]}]},
+{id:"day-8",tab:"Sat 6 Feb",short:"Yotei",where:"Niseko · Hirafu",title:"Day 8 · Frozen lake under Mt Yotei",lede:"Kalindi snowshoes to Hangetsu Lake, Lisa takes the powder.",
+hotel:"Q Fox GMG · booked",
+note:"<strong>Night option:</strong> guided night snowshoe tours also run in Niseko, if you want the forest by headlamp.",
+steps:[
+{t:"07:30",h:"Coffee",p:"",opts:[
+{n:"Mountain Kiosk Coffee",d:"Hirafu Welcome Centre, opens 07:00, beans by Takano Coffee.",tags:["k"],q:"Hirafu Welcome Center"},
+{n:"% Arabica Niseko",d:"Kyoto specialty brand, reviewers' favourite on the mountain. Closed Wednesdays.",tags:["k"],q:"% Arabica Niseko Hirafu"},
+{n:"Green Farm Deli Cafe",d:"In-house roaster, some of the best coffee in town. 08:00 to 17:00.",tags:["k"],q:"Green Farm Deli Cafe Niseko"}]},
+{t:"09:00",h:"Snowshoe to Hangetsu Lake",p:"Guided, at the foot of Mt Yotei.",opts:[
+{n:"Private half day",d:"Small, at your pace.",tags:[],q:"Hangetsu Lake Niseko",u:"https://en.activityjapan.com/publish/plan/29198"},
+{n:"Niseko Village / NAC",d:"Guided snowshoe tours.",tags:[],q:"Niseko Village",u:"https://www.niseko-village.com/en/guided-snowshoe-tours.html"}]},
+{t:"13:00",h:"Lunch",p:"Lisa's options are thin here.",opts:[
+{n:"Carrotsticks & Cravings",d:"Winter pop-up at The Vale with gluten-free and dairy-free options. No celiac reports yet.",tags:["a"],q:"The Vale Niseko"},
+{n:"Green Farm Deli Cafe",d:"Mushroom toast, falafel, vegan burger. Don't rely on it for Lisa.",tags:["v"],q:"Green Farm Deli Cafe Niseko"}]},
+{t:"16:00",h:"Onsen",p:"Soak tired legs.",opts:[
+{n:"Hirafutei Onsen (Niseko Prince)",d:"Women's bath faces Mt Yotei. About 800 m from the hotel, uphill or on the free shuttle.",tags:[],q:"Hirafutei Onsen Niseko Prince"},
+{n:"Niseko Grand Hotel",d:"Large garden outdoor bath, 20 min by taxi, book by app. Mon/Wed/Fri only the big outdoor bath from 14:00.",tags:[],q:"Niseko Grand Hotel onsen",u:"http://niseko-grand.com/"}]},
+{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
+{n:"Sushiya no Saito Niseko",d:"Gluten-free, vegan and vegetarian courses. Open from 15 December.",tags:["a","b"],q:"Sushiya no Saito Niseko",u:"https://www.tablecheck.com/en/sushisaito-niseko"},
+{n:"The Barn by Odin",d:"If last night worked, go back.",tags:["c"],q:"The Barn by Odin Niseko"}]}]},
+{id:"day-9",tab:"Sun 7 Feb",short:"Friend",where:"Niseko · Hirafu",title:"Day 9 · A slow day with your friend",lede:"No plan until dinner. Ski, soak, read, wander.",
+hotel:"Q Fox GMG · booked",
+note:"<strong>Friend dinner:</strong> agree the night with your friend. Sushiya no Saito works for both of you.",
+steps:[
+{t:"Morning",h:"Free",p:"Lisa skis, Kalindi chooses: an onsen, a walk, or coffee and a book."},
+{t:"Midday",h:"Lunch outside Hirafu",p:"Worth the drive for Lisa.",opts:[
+{n:"Miracle Yukiya",d:"Its owners describe a fully wheat-free and dairy-free kitchen with its own rice noodles. Near JR Niseko Station. Book dining ahead.",tags:["d","b"],q:"Miracle Yukiya Niseko",u:"https://nisekofood.jp/"}]},
+{t:"Afternoon",h:"Onsen",p:"Long soak before dinner. See the options list on day 8."},
+{t:"19:00",h:"Dinner with your friend",p:"Book ahead.",opts:[
+{n:"Sushiya no Saito Niseko",d:"Gluten-free, vegan and vegetarian courses.",tags:["a","b"],q:"Sushiya no Saito Niseko",u:"https://www.tablecheck.com/en/sushisaito-niseko"},
+{n:"Taj Mahal Hirafu",d:"Casual, listed gluten-free and vegetarian.",tags:["a","b"],q:"Taj Mahal Hirafu"}]}]},
+{id:"day-10",tab:"Mon 8 Feb",short:"Otaru",where:"Niseko to Otaru",title:"Day 10 · Canal of candles",lede:"A slow local train to a port town lit by thousands of snow lanterns.",
+hotel:"Otaru · TBD (near the station)",
+note:"<strong>Taxis don't wait in Hirafu:</strong> book one in the GO, Uber or DiDi app, or ask Q Fox if they drop guests at Kutchan Station.",
+steps:[
+{t:"10:30",h:"Taxi to Kutchan Station",p:"About 20 minutes."},
+{t:"11:00",h:"Coffee and a treat in Kutchan",p:"Near the station.",opts:[
+{n:"Sprout",d:"Home-roasted coffee. Sells gluten-free vegan cookies.",tags:["k","a"],q:"Sprout coffee Kutchan"},
+{n:"Fujii Sweets",d:"Rice-flour cakes and cookies. Not stated as fully gluten-free.",tags:["a"],q:"Okashi no Fujii Kutchan"}]},
+{t:"11:50",h:"Local train Kutchan to Otaru",p:"About 70 minutes, roughly hourly. Other departures: 12:55, 14:09. Seats can't be reserved."},
+{t:"13:30",h:"Check in near the station",p:"8 to 10 minutes' walk to the canal."},
+{t:"17:00",h:"Otaru Snow Light Path",p:"6 to 13 February. Snow lanterns and floating candles along the canal and the old railway line.",opts:[
+{n:"Festival guide",d:"Venues and lighting times.",tags:[],q:"Otaru Canal",u:"https://www.gltjp.com/en/article/item/21382/"}]},
+{t:"19:00",h:"Dinner",p:"Monday is the only night that works here.",opts:[
+{n:"Yabuhan",d:"Historic soba house with allergens and diets labelled. Ask whether the soba has wheat and about shared water. Closed Tue and Wed. Expect up to an hour's wait.",tags:["a","b"],q:"Yabuhan Otaru"}]}]},
+{id:"day-11",tab:"Tue 9 Feb",short:"Glass",where:"Otaru",title:"Day 11 · Glass and lanterns",lede:"Make something in glass, then help light the canal. Or trade the town for a half-day in the forest.",
+hotel:"Otaru · TBD",
+note:"<strong>Tuesday closures:</strong> The Glass Studio in Otaru and Yabuhan are closed today. Dinner is the weak spot: ask your hotel. If town isn't enough, there are snowshoe options (see Alternatives).",
+steps:[
+{t:"09:00",h:"Coffee",p:"",opts:[
+{n:"B3 Coffee Otaru",d:"Specialty coffee run by an Australian and his Japanese family. Top pick.",tags:["k"],q:"B3 Coffee Otaru"},
+{n:"Coffee House Chaff",d:"Small, quality-focused cafe.",tags:["k"],q:"Coffee House Chaff Otaru"}]},
+{t:"10:00",h:"Craft or forest",p:"",opts:[
+{n:"Glassblowing",d:"About 20 minutes. Your piece is ready 2 days later or shipped home.",tags:[],q:"Otaru glass workshop",u:"https://hoshinoresorts.com/en/guide/area/hokkaidotohoku/hokkaido/otaru/otaru-experience/"},
+{n:"Sandblasting",d:"Design a pattern and frost it onto Otaru glass, near the canal. Take it with you.",tags:[],q:"Otaru canal craft shop",u:"https://www.veltra.com/a/195818"},
+{n:"Half-day snowshoe",d:"Guided forest walk with tea outdoors. Free pickup at Otaru Station. Confirm Tuesday operation.",tags:[],q:"Otaru snowshoe",u:"https://en.activityjapan.com/publish/plan/45657"}]},
+{t:"11:30",h:"Lunch",p:"Lisa's strongest Otaru meal.",opts:[
+{n:"Otaru Hokushoan",d:"100% buckwheat soba and rice-flour tempura, in a historic building. Lunch Tue to Thu 11:00 to 14:00. Dashi uses bonito, so not for Kalindi. Ask about the fryer and water.",tags:["a"],q:"Otaru Hokushoan",u:"https://otaru-hokushoan.jp/"},
+{n:"Kometowa",d:"Rice-flour sweets shop with a small cafe upstairs. A treat, not a meal.",tags:["d"],q:"Kometowa Otaru"}]},
+{t:"15:00",h:"Make snow lanterns",p:"Join as on-the-day volunteers, then float candles on the canal.",opts:[
+{n:"Snow Light Path",d:"Volunteer and festival info.",tags:[],q:"Otaru Canal",u:"https://www.japan.travel/en/spot/1853/"}]},
+{t:"19:00",h:"Dinner",p:"Ask your hotel for a safe option for Lisa. cafe ku-pe is wheat-free but may be closed in winter: check its Instagram."}]},
+{id:"day-12",tab:"Wed 10 Feb",short:"To Kuramae",where:"Otaru to Tokyo · Kuramae",title:"Day 12 · Back to the city, to Kuramae",lede:"Train to the airport, a short flight, and a quiet first night in Kuramae, the maker's neighbourhood east of the Sumida river.",
+hotel:"KAIKA Tokyo by THE SHARE HOTELS · booked",
+note:"<strong>Hotel:</strong> KAIKA Tokyo, 2-16-5 Honjo, Sumida-ku. Art hotel in a former art storage building, a quiet residential street about 9 min walk from Kuramae Station. Three nights.",
+steps:[
+{t:"Morning",h:"Train Otaru to New Chitose",p:"Then a flight to Haneda. Many flights a day."},
+{t:"Afternoon",h:"Haneda to Kuramae",p:"Asakusa line direct, about 45 minutes, then an 8 to 9 minute walk to KAIKA."},
+{t:"17:00",h:"River walk at dusk",p:"Sumida river path near Kuramae Bridge: benches, open sky, Skytree view across the water."},
+{t:"19:00",h:"Easy dinner",p:"Near the hotel.",opts:[
+{n:"Tempura Asakusa SAKURA",d:"Rice-flour tempura, whole menu certified gluten-free (all but beer). 3 min from Asakusa Station. Write in the booking notes that you need dashi without bonito.",tags:["d","a"],q:"Tempura Asakusa SAKURA"},
+{n:"safn° at KAIKA",d:"On-site restaurant with vegan options. Easiest first night.",tags:["v"],q:"KAIKA Tokyo"}]}]},
+{id:"day-13",tab:"Thu 11 Feb",short:"Plum",where:"Tokyo or Atami",title:"Day 13 · Plum blossoms",lede:"The first blossoms of the year. Decide in the morning, depending on energy.",
+hotel:"KAIKA Tokyo · booked",
+note:"<strong>National holiday:</strong> expect crowds. Stall food is for browsing, so plan a safe meal for Lisa separately.",
+steps:[
+{t:"Morning",h:"Choose your plum day",p:"Neither needs a hotel change.",opts:[
+{n:"A: Atami Plum Garden",d:"Best blooms on 11 Feb, with early, mid and late varieties. Stalls, free amazake, a footbath. 08:30 to 16:00. About 2 hours round trip from Tokyo Station by shinkansen (Kuramae to Tokyo Station is about 15 min).",tags:[],q:"Atami Baien",u:"https://tokyocheapo.com/events/atami-plum-festival/"},
+{n:"B: Yushima Tenjin",d:"Stalls, tea, plum wine tasting, shamisen, near Ueno. About 15 min from Kuramae. 2027 dates not confirmed yet.",tags:[],q:"Yushima Tenjin",u:"https://tokyocheapo.com/events/bunkyo-plum-blossom-festival/"},
+{n:"B: Hanegi Park",d:"About 600 trees, music and stalls on weekends. West of Shinjuku. 6 to 28 Feb 2027.",tags:[],q:"Hanegi Park",u:"https://tokyocheapo.com/entertainment/outdoors/plum-blossoms-in-tokyo/"}]},
+{t:"Midday",h:"Lunch for Lisa",p:"Bring safe food for Atami, or eat in town.",opts:[
+{n:"Soranoiro Nippon",d:"Gluten-free and vegan ramen at Tokyo Station. Handy on the way to or from Atami.",tags:["c","b"],q:"Soranoiro Nippon Tokyo Station"},
+{n:"Atomi Yosowaka",d:"Dedicated vegan and gluten-free bakery in Kuramae, 4 min from the station. Brunch only. Open Thu from 10:30.",tags:["d","b"],q:"Atomi Yosowaka Kuramae"}]},
+{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
+{n:"Gluten Free T's Kitchen",d:"GIG-certified gluten-free, vegetarian and vegan options. Ueno-Hirokoji, about 15 min by train. Dinner 17:00 to 22:00. Not closed Thu.",tags:["d","b"],q:"Gluten Free T's Kitchen Ueno",u:"https://glutenfree.co.jp/"},
+{n:"Fleur de Sarrasin",d:"100% buckwheat galettes, craft cider, 3 min from Tsukuba Express Asakusa. Confirm cross-contamination before Lisa commits.",tags:["a","b"],q:"Fleur de Sarrasin Asakusa"}]}]},
+{id:"day-14",tab:"Fri 12 Feb",short:"Kuramae",where:"Tokyo · Kuramae",title:"Day 14 · Kuramae day",lede:"The maker's neighbourhood: notebook at Kakimori, your own ink, craft shops, tea and coffee.",
+hotel:"KAIKA Tokyo · booked",
+note:"<strong>Late start:</strong> cafes open around 11:00, craft shops 11:00 to 12:00. Mornings are for the river or an early Senso-ji (about 15 min walk north).",
+steps:[
+{t:"08:30",h:"Coffee",p:"",opts:[
+{n:"Coffee Wrights",d:"Main roastery in Kuramae.",tags:["k"],q:"Coffee Wrights Kuramae"},
+{n:"Leaves Coffee",d:"Small, quality-focused.",tags:["k"],q:"Leaves Coffee Kuramae"},
+{n:"Sol's Coffee",d:"Another Kuramae favourite.",tags:["k"],q:"Sol's Coffee Kuramae"}]},
+{t:"11:00",h:"Kakimori",p:"Make your own notebook: choose the cover, paper, binding. Upstairs at Inkstand, mix your own ink colour (appointment only).",opts:[
+{n:"Kakimori",d:"Original notebook, 3 to 4 steps, no booking. Inkstand upstairs is by appointment.",tags:[],q:"Kakimori Kuramae",u:"https://kakimori.com/en/"}]},
+{t:"13:00",h:"Lunch",p:"",opts:[
+{n:"Atomi Yosowaka",d:"Dedicated vegan and gluten-free bakery, brunch plates with rice-flour bagels. 9:30 to 16:30, open Fri.",tags:["d","b"],q:"Atomi Yosowaka Kuramae"},
+{n:"Yuwaeru",d:"Aged brown rice, seasonal vegetable dishes, organic, sake. For you. Gluten-free not confirmed.",tags:["v"],q:"Yuwaeru Kuramae"}]},
+{t:"14:30",h:"Afternoon · pick one",p:"",opts:[
+{n:"MAITO natural dye",d:"Studio inside the shop, one workshop a month: check dates.",tags:[],q:"MAITO Kuramae"},
+{n:"Nakamura Tea · Dandelion Chocolate",d:"Tea room; the chocolate shop next door serves Nakamura tea.",tags:[],q:"Nakamura Tea Kuramae"},
+{n:"Asakusa shopping",d:"Edo-kiriko glass, sashiko, kintsugi or woodblock print workshops are 10 to 20 min away. Pick from the Workshops page.",tags:[],q:"Asakusa Tokyo"}]},
+{t:"19:00",h:"Last dinner",p:"Book ahead.",opts:[
+{n:"Fleur de Sarrasin",d:"100% buckwheat galettes, Asakusa. Confirm cross-contamination.",tags:["a","b"],q:"Fleur de Sarrasin Asakusa"},
+{n:"Gluten Free Kushiage Su",d:"Whole kitchen gluten-free, six seats, starts 19:00. Seafood-heavy, vegetarian not confirmed. In Ginza, 20 min from Kuramae.",tags:["d","x"],q:"Gluten Free Kushiage Su Ginza"}]},
+{t:"21:30",h:"Pack",p:"Weigh bags, keep Lisa's flight snacks in hand luggage."}]},
+{id:"day-15",tab:"Sat 13 Feb",short:"Home",where:"Tokyo to Geneva",title:"Day 15 · Sayonara",lede:"Morning coffee, Asakusa line to Haneda, home the same night.",
+hotel:"On the plane",
+note:"<strong>Check in online</strong> 23 hours before. Confirm the special meals are still on the booking. KAIKA check-out is 10:00.",
+steps:[
+{t:"08:00",h:"Last coffee and checkout",p:"Pick one more Kuramae roaster."},
+{t:"09:30",h:"To Haneda",p:"Asakusa line direct from Kuramae, about 45 minutes, or taxi 30 to 40 minutes. Aim to be at Terminal 3 by 10:30."},
+{t:"12:35",h:"LH717 Haneda to Frankfurt",p:"Lands Frankfurt T1 at 19:00. 2h 20m to connect."},
+{t:"21:20",h:"LH1222 Frankfurt to Geneva",p:"Lands Geneva T1 at 22:30. Home."}]}
+];
+const tabs=document.getElementById("tabs"),day=document.getElementById("day");
+tabs.innerHTML=DAYS.map(d=>`<button class="tab" role="tab" id="t-${d.id}" aria-controls="day" aria-selected="false" data-id="${d.id}"><b>${d.tab}</b>${d.short}</button>`).join("");
+let done={};try{done=JSON.parse(localStorage.getItem("jp-done")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("jp-done",JSON.stringify(done))}catch(e){}};
+const optHTML=o=>`<div class="opt"><h4>${o.n}</h4><p>${o.d}</p>${o.tags.length?`<div class="tags">${o.tags.map(k=>`<span class="tag ${T[k][1]}">${T[k][0]}</span>`).join("")}</div>`:""}<div class="links"><a href="${map(o.q)}" target="_blank" rel="noopener">Map</a>${o.u?`<a href="${o.u}" target="_blank" rel="noopener">Details</a>`:""}</div></div>`;
+const hotelHTML=h=>{if(!h)return"";const booked=/booked/i.test(h);return `<p class="hotel${booked?" booked":""}"><span class="hotel-lbl">Hotel</span> ${h}</p>`};
+function show(id){
+const i=Math.max(0,DAYS.findIndex(d=>d.id===id)),d=DAYS[i];
+for(const b of tabs.children){const on=b.dataset.id===d.id;b.setAttribute("aria-selected",on);if(on)b.scrollIntoView({inline:"nearest",block:"nearest"})}
+const art=document.getElementById("art-"+d.id);
+day.innerHTML=`${art?`<figure class="dayart">${art.innerHTML}</figure>`:""}<div class="dayhead"><p class="where">${d.where}</p><h2>${d.title}</h2><p class="lede">${d.lede}</p>${hotelHTML(d.hotel)}</div>
+${d.note?`<div class="note">${d.note}</div>`:""}
+<ol class="tl">${d.steps.map((s,j)=>{const k=d.id+"-"+j;return `<li class="step${done[k]?" done":""}" data-k="${k}"><div class="time">${s.t}</div><div class="body"><h3><span>${s.h}</span></h3><p>${s.p}</p>${s.opts?`<details class="opts"><summary>${s.opts.length} options</summary>${s.opts.map(optHTML).join("")}</details>`:""}</div></li>`}).join("")}</ol>
+<div class="pager">${i>0?`<button class="btn" data-go="${DAYS[i-1].id}">Previous day</button>`:"<span></span>"}${i<DAYS.length-1?`<button class="btn" data-go="${DAYS[i+1].id}">Next day</button>`:"<span></span>"}</div>`;
+}
+const go=id=>{if(location.hash!=="#"+id)location.hash=id;else show(id)};
+tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)go(b.dataset.id)});
+day.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b){go(b.dataset.go);window.scrollTo({top:tabs.parentElement.offsetTop,behavior:"smooth"})}});
+day.addEventListener("change",e=>{const c=e.target.closest("input[data-k]");if(!c)return;done[c.dataset.k]=c.checked;save();c.closest(".step").classList.toggle("done",c.checked)});
+window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
+show(location.hash.slice(1)||"day-1");
+}
+</script>
 
 <template id="art-day-1"><svg viewBox="0 0 800 500" role="img" aria-label="Ginza street at dusk">
 <rect width="800" height="500" fill="#2b2f5a"/><rect y="300" width="800" height="200" fill="#1b1f3d"/>
@@ -35,7 +299,7 @@
 <path d="M0 420 H800" stroke="#f3c76b" stroke-width="3" stroke-dasharray="30 24"/>
 </svg><figcaption>Ginza at dusk</figcaption></template>
 
-<template id="art-day-2"><svg viewBox="0 0 800 500" role="img" aria-label="Oyu bathhouse in Nozawa in the snow">
+<template id="art-day-2"><svg viewBox="0 0 800 500" role="img" aria-label="Old wooden onsen inn in the snow">
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a6e"/><stop offset="1" stop-color="#8a9cc8"/></linearGradient>
 <linearGradient id="st" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <rect width="800" height="500" fill="url(#sk)"/>
@@ -50,7 +314,7 @@
 <rect x="120" y="150" width="60" height="80" fill="#f3c76b"/><rect x="60" y="145" width="36" height="34" fill="#f3c76b" opacity=".85"/><rect x="204" y="145" width="36" height="34" fill="#f3c76b" opacity=".85"/>
 <rect x="-20" y="228" width="340" height="14" rx="7" fill="#fff"/></g>
 <g class="snow" fill="#fff" opacity=".85"><circle cx="60" cy="40" r="3"/><circle cx="180" cy="10" r="2"/><circle cx="320" cy="60" r="3"/><circle cx="470" cy="20" r="2"/><circle cx="610" cy="50" r="3"/><circle cx="740" cy="15" r="2"/></g>
-</svg><figcaption>Oyu, Nozawa</figcaption></template>
+</svg><figcaption>Masuya, Shibu Onsen</figcaption></template>
 
 <template id="art-day-3"><svg viewBox="0 0 800 500" role="img" aria-label="Snow monkey soaking in a steaming pool">
 <rect width="800" height="500" fill="#3c4a5e"/><path d="M0 0 H800 V200 Q600 160 400 210 T0 190Z" fill="#56657c"/>
@@ -65,7 +329,7 @@
 <g class="snow" fill="#fff"><circle cx="120" cy="40" r="3"/><circle cx="340" cy="20" r="2"/><circle cx="580" cy="50" r="3"/><circle cx="720" cy="30" r="2"/></g>
 </svg><figcaption>Jigokudani snow monkeys</figcaption></template>
 
-<template id="art-day-5"><svg viewBox="0 0 800 500" role="img" aria-label="Shinkansen crossing snowy fields">
+<template id="art-day-4"><svg viewBox="0 0 800 500" role="img" aria-label="Shinkansen crossing snowy fields">
 <rect width="800" height="500" fill="#dfe7f5"/><path d="M0 230 L200 120 L360 210 L520 90 L800 220 V500 H0Z" fill="#b9c7e3"/>
 <rect y="300" width="800" height="200" fill="#f8fbff"/><rect y="352" width="800" height="8" fill="#8d97ad"/>
 <path d="M120 300 H640 Q760 300 790 345 H120Z" fill="#f4f6fa" stroke="#9aa6bf" stroke-width="3"/>
@@ -74,7 +338,7 @@
 <g class="snow" fill="#fff"><circle cx="90" cy="60" r="3"/><circle cx="300" cy="30" r="2"/><circle cx="520" cy="70" r="3"/><circle cx="700" cy="25" r="2"/></g>
 </svg><figcaption>Hokuriku Shinkansen</figcaption></template>
 
-<template id="art-day-6"><svg viewBox="0 0 800 500" role="img" aria-label="Kanazawa teahouse lane in snow">
+<template id="art-day-5"><svg viewBox="0 0 800 500" role="img" aria-label="Kanazawa teahouse lane in snow">
 <rect width="800" height="500" fill="#e9edf5"/><rect y="390" width="800" height="110" fill="#fbfcff"/>
 <g fill="#6b3b26"><rect x="0" y="170" width="250" height="220"/><rect x="550" y="170" width="250" height="220"/><rect x="290" y="210" width="220" height="180"/></g>
 <g fill="#4a2818"><path d="M-10 175 L130 120 L260 175Z"/><path d="M540 175 L670 120 L810 175Z"/><path d="M280 215 L400 165 L520 215Z"/></g>
@@ -102,250 +366,5 @@
 <g fill="#ffd27a" opacity=".25"><circle cx="150" cy="390" r="16"/><circle cx="290" cy="420" r="16"/><circle cx="450" cy="380" r="16"/><circle cx="600" cy="430" r="16"/><circle cx="720" cy="395" r="16"/></g>
 <g class="snow" fill="#fff" opacity=".8"><circle cx="100" cy="40" r="3"/><circle cx="340" cy="20" r="2"/><circle cx="560" cy="50" r="3"/><circle cx="740" cy="25" r="2"/></g>
 </svg><figcaption>Snow Light Path, Otaru</figcaption></template>
-<script>
-{
-const T={d:["Celiac: dedicated","d"],c:["Celiac: careful","c"],a:["Celiac: ask","c"],b:["Both of you","b"],v:["Vegetarian",""],x:["Not for Lisa",""],k:["Coffee",""]};
-const map=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
-const DAYS=[
-{id:"day-0",tab:"Fri 29 Jan",short:"Fly",where:"Geneva to Tokyo",title:"Day 0 · Up and away",lede:"Two Lufthansa flights, business class, landing at Haneda the next morning.",
-note:"<strong>Before you go:</strong> online check-in opens 23 hours before departure. Japan needs Advance Passenger Information, so fill it in at check-in. Ask Lufthansa for a gluten-free meal for Lisa and a vegetarian meal for Kalindi in Manage booking, and pack safe snacks in case.",
-steps:[
-{t:"09:25",h:"LH2383 Geneva to Munich",p:"Geneva T1, lands Munich T2 at 10:35. 2h 20m to connect."},
-{t:"12:55",h:"LH714 Munich to Tokyo Haneda",p:"Munich T2 to Haneda T3, arriving Sat 30 Jan at 09:15. Sleep as much as you can."},
-]},
-{id:"day-1",tab:"Sat 30 Jan",short:"Tokyo",where:"Tokyo · Ginza",title:"Day 1 · Soft landing",lede:"Nothing to rush. Coffee, an easy lunch, a slow wander through Ginza and an early night.",
-note:"<strong>Hotel:</strong> not booked yet. Most Tokyo hotels check in around 15:00, so plan to drop your bags in the morning and come back.",
-steps:[
-{t:"09:15",h:"Land at Haneda, Terminal 3",p:"Immigration, bags, then cash and an IC travel card (Suica or Pasmo) for trains and konbini."},
-{t:"10:30",h:"Taxi to Ginza",p:"About 30 to 40 minutes depending on traffic. Taxis take cards. The airport limousine bus is the alternative, about 45 to 70 minutes, with staff loading your bags."},
-{t:"11:15",h:"Drop bags at the hotel",p:"Freshen up, then head out on foot."},
-{t:"11:30",h:"First coffee",p:"Pick one, all walkable.",opts:[
-{n:"Bongen Coffee",d:"Specialty, highly rated, in the backstreets toward Tsukiji.",tags:["k"],q:"Bongen Coffee Ginza"},
-{n:"Geshary Coffee",d:"Serves only Gesha beans. A short walk away in Hibiya.",tags:["k"],q:"Geshary Coffee Hibiya"},
-{n:"METoA Cafe & Kitchen",d:"Australian-style specialty cafe in Ginza.",tags:["k"],q:"METoA Cafe Kitchen Ginza"}]},
-{t:"12:30",h:"Easy lunch",p:"FANCL is the safest first meal of the trip.",opts:[
-{n:"FANCL Brown Rice Meals",d:"Whole kitchen gluten-free. Weekday lunch has a vegan plate set. 1 min from Ginza Station exit A4. Lunch 11:30 to 16:00.",tags:["d","b"],q:"FANCL Ginza Square"},
-{n:"Soranoiro Nippon",d:"Gluten-free shio ramen with brown rice noodles, and vegan ramen. Tokyo Station Ramen Street, about 1 km. Expect a queue.",tags:["c","b"],q:"Soranoiro Nippon Tokyo Station"}]},
-{t:"14:00",h:"Slow afternoon",p:"Choose by energy.",opts:[
-{n:"Washi papermaking at Ozu Washi",d:"Tokyo's washi house since 1653, in Nihonbashi. About 45 minutes, you take your sheet home the same day. Book ahead.",tags:[],q:"Ozu Washi Nihonbashi",u:"https://www.gotokyo.org/en/workshop/sd037/index.html"},
-{n:"Ginza wander",d:"Stationery, paper and craft shops for a first look, ahead of your shopping days at the end of the trip.",tags:[],q:"Ginza stationery shop"},
-{n:"Shimokitazawa Tengu Festival",d:"Setsubun parade. The 2027 dates aren't confirmed yet, so check before going.",tags:[],q:"Shimokitazawa"}]},
-{t:"15:00",h:"Check in and rest",p:"Bath, nap, unpack only what you need: you leave for the mountains tomorrow."},
-{t:"18:30",h:"Dinner",p:"All need booking ahead.",opts:[
-{n:"Ain Soph Ginza",d:"Plant-based Japanese with gluten-free dishes. Dinner from 18:00 is the menu reviewers rate highest. Some cross-contact risk noted.",tags:["c","b"],q:"Ain Soph Ginza"},
-{n:"Gluten Free Kushiage Su",d:"Whole kitchen gluten-free. Six-seat counter, seasonal fried skewers, everyone starts at 19:00. Book via TableCheck. Seafood-heavy, vegetarian not confirmed.",tags:["d","x"],q:"Gluten Free Kushiage Su Ginza"},
-{n:"Faro",d:"Fine dining with a vegan tasting menu that needs an advance reservation. Kalindi's special dinner.",tags:["v"],q:"Faro Shiseido Building Ginza",u:"https://guide.michelin.com/rs/en/tokyo-region/tokyo/restaurant/faro-1194154"}]},
-{t:"21:00",h:"Early night",p:"Jet lag is real. Tomorrow is a travel day."}]},
-{id:"day-2",tab:"Sun 31 Jan",short:"To Nozawa",where:"Tokyo to Nozawa Onsen",title:"Day 2 · Into the snow",lede:"One bullet train and one bus take you from Ginza to a hot spring village under a ski mountain.",
-note:"<strong>Food on the move:</strong> train food is a gluten risk for Lisa. Pack her snacks from Tokyo. Konbini backup: plain salted salmon or umeboshi onigiri, after reading the whole label.",
-steps:[
-{t:"08:00",h:"Coffee and checkout",p:"Grab coffee near the hotel, then a short taxi to Tokyo Station (about 1 km)."},
-{t:"09:00",h:"Hokuriku Shinkansen to Iiyama",p:"100 to 120 minutes, about one train an hour. Reserve seats. Watch the fields turn white after Nagano."},
-{t:"11:00",h:"Nozawa Onsen Liner bus",p:"From Iiyama's Chikuma river exit, bus stop 4. Tickets from the machine by the stop. About 25 minutes, every 1 to 2 hours. Take the Liner, not the slower local bus with no luggage space. Buses get crowded with skiers, so a taxi or Uber is the fallback."},
-{t:"12:00",h:"Arrive, drop bags",p:"Everything in the village is walkable from the bus terminal."},
-{t:"12:30",h:"Coffee and lunch",p:"Get your bearings over food.",opts:[
-{n:"Shizen",d:"Mostly vegan cafe and yoga space. Gluten-free options change daily.",tags:["a","b"],q:"Shizen Collective Nozawa Onsen"},
-{n:"Tanuki cafe",d:"Hand-drip coffee with its own blend, just down from Oyu.",tags:["k"],q:"Tanuki cafe Nozawa Onsen"},
-{n:"Nappa Cafe",d:"Locals' favourite for coffee, served in real cups, plus cakes.",tags:["k"],q:"Nappa Cafe Nozawa Onsen"}]},
-{t:"14:00",h:"Walk the village",p:"Narrow lanes, canals and steam. Stop at Ogama, the boiling spring near 100°C where villagers cook eggs and vegetables. Only villagers cook there, but shops next to it sell onsen eggs."},
-{t:"16:00",h:"First bath: Oyu",p:"The largest bathhouse, a wooden building in the centre. Free, open 06:00 to 23:00 in winter. The water is very hot: ease in, and ask before cooling it with cold water. The baths are kept by neighbourhood groups, so treat them like someone's home."},
-{t:"18:30",h:"Dinner in the village",p:"Restaurants are small: book ahead and keep the booking.",opts:[
-{n:"Village restaurant guide",d:"Filter for gluten-free, vegetarian and vegan.",tags:[],q:"Nozawa Onsen restaurants",u:"https://nozawahospitality.com/bars-restaurants"},
-{n:"Pots Bar & Kitchen",d:"Gluten-free items marked on the menu. Reviewers rated cross-contact care only somewhat, so Lisa should still ask.",tags:["a"],q:"Pots Bar Kitchen Nozawa Onsen"}]}]},
-{id:"day-3",tab:"Mon 1 Feb",short:"Monkeys",where:"Nozawa · Jigokudani",title:"Day 3 · Snow monkeys",lede:"A morning or day out to the macaques in their steaming pool, then baths and dinner back in Nozawa.",
-note:"<strong>Book first:</strong> the monkey park uses timed-entry tickets booked online for winter 2026-27. The direct bus runs once a day each way, so its return time sets your time at the park. Its 2026-27 times aren't published yet.",
-steps:[
-{t:"AM",h:"Choose how to go",p:"Two ways from Nozawa.",opts:[
-{n:"Direct winter bus",d:"Once a day each way, via Iiyama. Board at Nozawa Grand Hotel or the Chuo bus terminal. No reservation needed. Half a day.",tags:[],q:"Nozawa Onsen Chuo bus terminal",u:"https://www.snowmonkeyresorts.com/access/from-nozawa-how-to-get-to-snow-monkey/"},
-{n:"Group day tour",d:"Monkeys, Zenko-ji temple and sake, meeting 09:00 at the Chuo bus terminal. A full day. The set lunch is a gluten risk: ask before booking, or bring Lisa's food.",tags:[],q:"Nozawa Onsen Chuo bus terminal",u:"https://www.snowmonkeyresorts.com/?p=1227"}]},
-{t:"",h:"Forest walk to the park",p:"About 30 minutes on a wide, icy path through tall cedars. Wear microspikes or rent crampons at the trailhead."},
-{t:"",h:"The monkeys",p:"Stand back, no food, no touching, no staring them down. Enza Cafe at the trailhead has good coffee; its food isn't checked for Lisa, so bring hers."},
-{t:"PM",h:"Back in Nozawa",p:"Warm up with coffee, then a bath crawl: collect stamps at the checkpoints in front of each of the 13 bathhouses."},
-{t:"18:30",h:"Dinner",p:"Same village guide as last night. Try somewhere new."}]},
-{id:"day-4",tab:"Tue 2 Feb",short:"Forest",where:"Nozawa Onsen",title:"Day 4 · Beech forest",lede:"Lisa skis, Kalindi snowshoes through old beech and cedar. Meet up for the baths.",
-note:"<strong>Vine baskets:</strong> Nozawa's own craft is weaving akebi vine, softened in the Ogama spring. Ask your inn or the tourist information centre to book a session.",
-steps:[
-{t:"08:00",h:"Coffee and breakfast",p:"Fuel up before the mountain.",opts:[
-{n:"Shizen",d:"Mostly vegan, gluten-free options that change daily.",tags:["a","b"],q:"Shizen Collective Nozawa Onsen"},
-{n:"Tanuki cafe",d:"Hand-drip coffee and breakfast, just down from Oyu.",tags:["k"],q:"Tanuki cafe Nozawa Onsen"}]},
-{t:"10:00",h:"Snowshoe in the beech forest",p:"Pick one.",opts:[
-{n:"Resort's guided beech forest walk",d:"From late January. Gondola and chairlift up, then a walk through primeval beech towards Lake Sutaka.",tags:[],q:"Nozawa Onsen Hikage gondola",u:"https://en.nozawaski.com/the-mountain/snow-activities/snowshoeing"},
-{n:"Forest therapy walk at Hokuryu Lake",d:"A slow, guided walk around a heart-shaped lake, about 3 hours from 09:00.",tags:[],q:"Hokuryu Lake Iiyama",u:"https://en.activityjapan.com/publish/plan/39642"},
-{n:"On your own",d:"Rent snowshoes for the virgin beech forest by the Uenotaira slope.",tags:[],q:"Nagasaka Gondola Nozawa Onsen",u:"https://en.nozawaski.com/the-mountain/snow-activities/snowshoeing"}]},
-{t:"14:00",h:"Vine basket weaving",p:"About 2 hours to make a basket. Book through your inn.",opts:[
-{n:"Nozawa Hospitality craft workshop",d:"For guests of their properties, booked through the concierge.",tags:[],q:"Nozawa Onsen",u:"https://nozawahospitality.com/workshops-tours-experiences-events/basket-weaving"},
-{n:"Matsuya ryokan",d:"Vine craft for guests, about 2 hours.",tags:[],q:"Matsuya Nozawa Onsen",u:"https://hpdsp.jp/matsuya/en/stay"}]},
-{t:"17:00",h:"Bath crawl, round two",p:"Pick up the stamps you missed yesterday."},
-{t:"19:00",h:"Last dinner in Nozawa",p:"Book ahead.",opts:[
-{n:"Village restaurant guide",d:"Filter for gluten-free, vegetarian and vegan.",tags:[],q:"Nozawa Onsen restaurants",u:"https://nozawahospitality.com/bars-restaurants"}]}]},
-{id:"day-5",tab:"Wed 3 Feb",short:"Kanazawa",where:"Nozawa to Kanazawa",title:"Day 5 · Snow paper, then teahouses",lede:"Make paper bleached on snow in Iiyama, ride the shinkansen to Kanazawa, and arrive for Setsubun.",
-note:"<strong>Setsubun:</strong> 3 February is the bean-throwing festival that marks the end of winter. Kanazawa's Utasu Shrine is next to the Higashi Chaya teahouse district.",
-steps:[
-{t:"09:00",h:"Liner bus to Iiyama",p:"About 25 minutes. Leave your bags in a station locker."},
-{t:"09:45",h:"Uchiyama washi at the Iiyama paper studio",p:"Paper made here for 350 years, bleached on snow. About 10 minutes' walk from the station. Make postcards or bookmarks, 10 to 20 minutes plus drying. Simple English. Closing days are irregular, so book through the Iiyama tourism bureau.",opts:[
-{n:"Iiyama Handicraft Paper Studio",d:"Uchiyama-gami, a nationally designated traditional craft.",tags:[],q:"Iiyama Handicraft Paper Studio",u:"https://www.iiyama-ouendan.net/en/?p=1498"}]},
-{t:"11:30",h:"Shinkansen Iiyama to Kanazawa",p:"Direct Hakutaka, about 1h15. Trains roughly every hour."},
-{t:"13:00",h:"Drop bags, coffee",p:"Stay central, between Korinbo, Omicho and Higashi Chaya.",opts:[
-{n:"Nonstop Coffee Stand & Roastery",d:"Tiny stand near Higashi Chaya. Hand drip served in wine glasses.",tags:["k"],q:"Nonstop Coffee Stand Kanazawa"},
-{n:"Cafe Tamon",d:"Rice-flour pancakes reported safe for celiacs, in the teahouse district.",tags:["c"],q:"Cafe Tamon Kanazawa"}]},
-{t:"16:00",h:"Setsubun at Utasu Shrine",p:"Bean throwing to chase away bad luck, right next to Higashi Chaya.",opts:[
-{n:"Kanazawa February events",d:"Festival details and times.",tags:[],q:"Utasu Shrine Kanazawa",u:"https://www.magical-trip.com/media/kanazawa-events-february-2026-winter-illuminations-traditional-festivals-geiko-shows-art-exhibitions/"}]},
-{t:"17:30",h:"Higashi Chaya at dusk",p:"Lanterns on, wooden lattices, snow on the eaves."},
-{t:"19:00",h:"Dinner",p:"The strongest food stop of the trip. Book both.",opts:[
-{n:"Love For All",d:"Dedicated gluten-free, almost all vegetarian and vegan. Probably your best shared dinner of the trip. Hours can change, check Instagram.",tags:["d","b"],q:"Love For All Kanazawa",u:"https://www.atly.com/gluten-free/location/LoveForAll"},
-{n:"Aashirwad",d:"Indian. Trained staff, low cross-contact risk on Atly, big vegetarian menu. Reserve.",tags:["c","b"],q:"Aashirwad Kanazawa",u:"https://www.atly.com/gluten-free/location/Aashirwad"}]}]},
-{id:"day-6",tab:"Thu 4 Feb",short:"Crafts",where:"Kanazawa",title:"Day 6 · Gold, gardens and tea",lede:"Kenroku-en in its winter rope cones, tea in a garden teahouse, and an afternoon with your hands in a craft.",
-note:"<strong>One gold craft:</strong> gold leaf and kintsugi both use gold. Pick one for today.",
-steps:[
-{t:"08:30",h:"Coffee",p:"Kanazawa's best roasters.",opts:[
-{n:"Townsfolk Coffee",d:"Light roasts by a barista trained in Denmark, near Omicho Market. Top pick.",tags:["k"],q:"Townsfolk Coffee Kanazawa"},
-{n:"Kanazawaya Coffee Head Office",d:"Roastery just outside the castle's north gate.",tags:["k"],q:"Kanazawaya Coffee Shop Head Office"}]},
-{t:"09:30",h:"Kenroku-en and tea",p:"The pines are tied up with yukitsuri ropes against the snow. Stop for tea in a garden teahouse.",opts:[
-{n:"Kanazawa in winter",d:"Garden, castle and winter sights.",tags:[],q:"Kenrokuen",u:"https://visitkanazawa.jp/en/feature/detail_238.html"}]},
-{t:"12:30",h:"Lunch",p:"Both safe for Lisa.",opts:[
-{n:"Shirom Creperie",d:"100% gluten-free galettes and crepes. Small, owner-run.",tags:["d"],q:"Shirom Creperie Kanazawa",u:"https://www.glutoapp.com/en/place/37789/shirom-creperie"},
-{n:"Cafe Tamon",d:"Rice-flour pancakes, in the teahouse district.",tags:["c"],q:"Cafe Tamon Kanazawa"}]},
-{t:"14:00",h:"Craft afternoon",p:"Pick one.",opts:[
-{n:"Gold leaf at Hakuza",d:"With a master artisan. Kanazawa makes almost all of Japan's gold leaf.",tags:[],q:"Hakuza Kanazawa",u:"https://visitkanazawa.jp/en/activities/detail_2384.html"},
-{n:"Gold leaf at Higashi Chaya, with matcha",d:"In the teahouse district.",tags:[],q:"Higashi Chaya Kanazawa",u:"https://visitkanazawa.jp/en/activities/detail_1691.html"},
-{n:"Kintsugi with Rin Kiyose",d:"Fourth generation of a Kaga maki-e lacquer family. Private, about 75 minutes, English.",tags:[],q:"IN KANAZAWA HOUSE",u:"https://www.japan.travel/en/experiences-in-japan/5956/"},
-{n:"Wagashi making",d:"Near Kenroku-en. Check the sweets are wheat-free before Lisa eats them.",tags:[],q:"Kenrokuen",u:"https://visitkanazawa.jp/en/activities/detail_822.html"},
-{n:"Mizuhiki cord knots",d:"At Tsuda Mizuhiki Orikata, where the craft started.",tags:[],q:"Tsuda Mizuhiki Orikata",u:"https://visitkanazawa.jp/en/trip-ideas/detail_403.html"}]},
-{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
-{n:"Kanazawa Temakizushi Coil",d:"Build-your-own hand rolls with gluten-free soy sauce. Swap out the wheat tempura and check sauces.",tags:["a","b"],q:"Kanazawa Temakizushi Coil"},
-{n:"Osushi to Genshiyaki Nakamura",d:"Izakaya that cooks with gluten-free in mind, near the station. Thursday works, it closes Wednesdays.",tags:["a"],q:"Osushi to Genshiyaki Nakamura Kanazawa"},
-{n:"Takano",d:"Macrobiotic vegan Japanese with vegetables from its own farm. A bit outside the centre.",tags:["v"],q:"Takano Kanazawa macrobiotic"}]}]},
-{id:"day-7",tab:"Fri 5 Feb",short:"Fly north",where:"Kanazawa to Niseko",title:"Day 7 · Up to Hokkaido",lede:"Bus, plane and ski bus to Hirafu, arriving in late afternoon at the foot of Mt Yotei.",
-note:"<strong>Food warning:</strong> Niseko is the hardest stop for celiac. Book Lisa's dinners ahead. The Resort Liner bus needs a reservation.",
-steps:[
-{t:"09:00",h:"Bus to Komatsu Airport",p:"Limousine bus from Kanazawa Station West Gate, stop 3. About 40 minutes."},
-{t:"11:20",h:"ANA NH1173 Komatsu to New Chitose",p:"Lands 12:50. Backup: NH1175 at 14:20, landing 15:50."},
-{t:"13:50",h:"Hokkaido Resort Liner to Hirafu",p:"From the domestic terminal, arriving at Hirafu Welcome Center 16:45. If the flight is late, the 15:50 bus arrives 18:45. With the backup flight, take the 17:50 bus, arriving 20:45."},
-{t:"17:00",h:"Check in, settle",p:"Stay in lower Hirafu near the intersection to keep dinner walkable."},
-{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
-{n:"The Barn by Odin",d:"French bistro with Hokkaido produce. Trained staff; celiacs report the chef fried potatoes separately. Lisa's best everyday dinner in Hirafu.",tags:["c"],q:"The Barn by Odin Niseko"},
-{n:"Taj Mahal Hirafu",d:"Indian, listed gluten-free, vegetarian and vegan. Winter hours not confirmed yet.",tags:["a","b"],q:"Taj Mahal Hirafu"},
-{n:"Kougetsu",d:"Izakaya with clearly marked vegan dishes. Bookings fill months ahead.",tags:["v"],q:"Kougetsu Niseko"}]}]},
-{id:"day-8",tab:"Sat 6 Feb",short:"Yotei",where:"Niseko · Hirafu",title:"Day 8 · Frozen lake under Mt Yotei",lede:"Kalindi snowshoes to Hangetsu Lake, Lisa takes the powder.",
-note:"<strong>Night option:</strong> guided night snowshoe tours also run in Niseko, if you want the forest by headlamp.",
-steps:[
-{t:"07:30",h:"Coffee",p:"Pick one.",opts:[
-{n:"Mountain Kiosk Coffee",d:"Hirafu Welcome Centre, opens 07:00, beans by Takano Coffee.",tags:["k"],q:"Hirafu Welcome Center"},
-{n:"% Arabica Niseko",d:"Kyoto specialty brand, reviewers' favourite on the mountain. Closed Wednesdays.",tags:["k"],q:"% Arabica Niseko Hirafu"},
-{n:"Green Farm Deli Cafe",d:"In-house roaster, some of the best coffee in town. 08:00 to 17:00.",tags:["k"],q:"Green Farm Deli Cafe Niseko"}]},
-{t:"09:00",h:"Snowshoe to Hangetsu Lake",p:"Guided, at the foot of Mt Yotei.",opts:[
-{n:"Private half day",d:"Small, at your pace.",tags:[],q:"Hangetsu Lake Niseko",u:"https://en.activityjapan.com/publish/plan/29198"},
-{n:"Niseko Village / NAC",d:"Guided snowshoe tours.",tags:[],q:"Niseko Village",u:"https://www.niseko-village.com/en/guided-snowshoe-tours.html"}]},
-{t:"13:00",h:"Lunch",p:"Lisa's options are thin here.",opts:[
-{n:"Carrotsticks & Cravings",d:"Winter pop-up at The Vale with gluten-free and dairy-free options. No celiac reports yet.",tags:["a"],q:"The Vale Niseko"},
-{n:"Green Farm Deli Cafe",d:"Mushroom toast, falafel, vegan burger. Don't rely on it for Lisa.",tags:["v"],q:"Green Farm Deli Cafe Niseko"}]},
-{t:"16:00",h:"Onsen",p:"Soak tired legs."},
-{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
-{n:"Sushiya no Saito Niseko",d:"Gluten-free, vegan and vegetarian courses. Open from 15 December.",tags:["a","b"],q:"Sushiya no Saito Niseko",u:"https://www.tablecheck.com/en/sushisaito-niseko"},
-{n:"The Barn by Odin",d:"If last night worked, go back.",tags:["c"],q:"The Barn by Odin Niseko"}]}]},
-{id:"day-9",tab:"Sun 7 Feb",short:"Friend",where:"Niseko · Hirafu",title:"Day 9 · A slow day with your friend",lede:"No plan until dinner. Ski, soak, read, wander.",
-note:"<strong>Friend dinner:</strong> agree the night with your friend. Sushiya no Saito works for both of you.",
-steps:[
-{t:"Morning",h:"Free",p:"Lisa skis, Kalindi chooses: an onsen, a walk, or coffee and a book."},
-{t:"Midday",h:"Lunch outside Hirafu",p:"Worth the drive for Lisa.",opts:[
-{n:"Miracle Yukiya",d:"Its owners describe a fully wheat-free and dairy-free kitchen with its own rice noodles. Near JR Niseko Station. Book dining ahead.",tags:["d","b"],q:"Miracle Yukiya Niseko",u:"https://nisekofood.jp/"}]},
-{t:"Afternoon",h:"Onsen",p:"Long soak before dinner."},
-{t:"19:00",h:"Dinner with your friend",p:"Book ahead.",opts:[
-{n:"Sushiya no Saito Niseko",d:"Gluten-free, vegan and vegetarian courses.",tags:["a","b"],q:"Sushiya no Saito Niseko",u:"https://www.tablecheck.com/en/sushisaito-niseko"},
-{n:"Taj Mahal Hirafu",d:"Casual, listed gluten-free and vegetarian.",tags:["a","b"],q:"Taj Mahal Hirafu"}]}]},
-{id:"day-10",tab:"Mon 8 Feb",short:"Otaru",where:"Niseko to Otaru",title:"Day 10 · Canal of candles",lede:"A slow local train to a port town lit by thousands of snow lanterns.",
-note:"<strong>Taxis don't wait in Hirafu:</strong> book one in the GO, Uber or DiDi app, or ask if your lodging drops guests at Kutchan Station.",
-steps:[
-{t:"10:30",h:"Taxi to Kutchan Station",p:"About 20 minutes."},
-{t:"11:00",h:"Coffee and a treat in Kutchan",p:"Near the station.",opts:[
-{n:"Sprout",d:"Home-roasted coffee. Sells gluten-free vegan cookies.",tags:["k","a"],q:"Sprout coffee Kutchan"},
-{n:"Fujii Sweets",d:"Rice-flour cakes and cookies. Not stated as fully gluten-free.",tags:["a"],q:"Okashi no Fujii Kutchan"}]},
-{t:"11:50",h:"Local train Kutchan to Otaru",p:"About 70 minutes, roughly hourly. Other departures: 12:55, 14:09. Seats can't be reserved."},
-{t:"13:30",h:"Check in near the station",p:"8 to 10 minutes' walk to the canal."},
-{t:"17:00",h:"Otaru Snow Light Path",p:"6 to 13 February. Snow lanterns and floating candles along the canal and the old railway line.",opts:[
-{n:"Festival guide",d:"Venues and lighting times.",tags:[],q:"Otaru Canal",u:"https://www.gltjp.com/en/article/item/21382/"}]},
-{t:"19:00",h:"Dinner",p:"Monday is the only night that works here.",opts:[
-{n:"Yabuhan",d:"Historic soba house with allergens and diets labelled. Ask whether the soba has wheat and about shared water. Closed Tue and Wed. Expect up to an hour's wait.",tags:["a","b"],q:"Yabuhan Otaru"}]}]},
-{id:"day-11",tab:"Tue 9 Feb",short:"Glass",where:"Otaru",title:"Day 11 · Glass and lanterns",lede:"Make something in glass, then help light the canal.",
-note:"<strong>Tuesday closures:</strong> The Glass Studio in Otaru and Yabuhan are closed today. Dinner is the weak spot: ask your hotel.",
-steps:[
-{t:"09:00",h:"Coffee",p:"Pick one.",opts:[
-{n:"B3 Coffee Otaru",d:"Specialty coffee run by an Australian and his Japanese family. Top pick.",tags:["k"],q:"B3 Coffee Otaru"},
-{n:"Coffee House Chaff",d:"Small, quality-focused cafe.",tags:["k"],q:"Coffee House Chaff Otaru"}]},
-{t:"10:00",h:"Glass workshop",p:"Pick one.",opts:[
-{n:"Glassblowing",d:"About 20 minutes. Your piece is ready 2 days later or shipped home.",tags:[],q:"Otaru glass workshop",u:"https://hoshinoresorts.com/en/guide/area/hokkaidotohoku/hokkaido/otaru/otaru-experience/"},
-{n:"Sandblasting",d:"Design a pattern and frost it onto Otaru glass, near the canal. Take it with you.",tags:[],q:"Otaru canal craft shop",u:"https://www.veltra.com/a/195818"}]},
-{t:"11:30",h:"Lunch",p:"Lisa's strongest Otaru meal.",opts:[
-{n:"Otaru Hokushoan",d:"100% buckwheat soba and rice-flour tempura, in a historic building. Lunch Tue to Thu 11:00 to 14:00. Dashi uses bonito, so not for Kalindi. Ask about the fryer and water.",tags:["a"],q:"Otaru Hokushoan",u:"https://otaru-hokushoan.jp/"},
-{n:"Kometowa",d:"Rice-flour sweets shop with a small cafe upstairs. A treat, not a meal.",tags:["d"],q:"Kometowa Otaru"}]},
-{t:"15:00",h:"Make snow lanterns",p:"Join as on-the-day volunteers, then float candles on the canal.",opts:[
-{n:"Snow Light Path",d:"Volunteer and festival info.",tags:[],q:"Otaru Canal",u:"https://www.japan.travel/en/spot/1853/"}]},
-{t:"19:00",h:"Dinner",p:"Ask your hotel for a safe option for Lisa. cafe ku-pe is wheat-free but may be closed in winter: check its Instagram."}]},
-{id:"day-12",tab:"Wed 10 Feb",short:"Tokyo",where:"Otaru to Tokyo",title:"Day 12 · Back to the city",lede:"Train to the airport, a short flight, and a quiet night in Ginza.",
-note:"<strong>Hotel:</strong> same Ginza base as day 1, three nights.",
-steps:[
-{t:"Morning",h:"Train Otaru to New Chitose",p:"Then a flight to Haneda. Many flights a day."},
-{t:"Afternoon",h:"Taxi to Ginza",p:"About 30 to 40 minutes. Check in, rest."},
-{t:"19:00",h:"Easy dinner",p:"Close to the hotel.",opts:[
-{n:"FANCL Brown Rice Meals",d:"Whole kitchen gluten-free. Weekday dinner 17:00 to 22:00, one daily vegan option.",tags:["d","b"],q:"FANCL Ginza Square"},
-{n:"Ain Soph Ginza",d:"Plant-based Japanese with gluten-free dishes.",tags:["c","b"],q:"Ain Soph Ginza"}]}]},
-{id:"day-13",tab:"Thu 11 Feb",short:"Plum",where:"Tokyo or Atami",title:"Day 13 · Plum blossoms",lede:"The first blossoms of the year. Decide in the morning, depending on energy.",
-note:"<strong>National holiday:</strong> expect crowds. Stall food is for browsing, so plan a safe meal for Lisa separately.",
-steps:[
-{t:"Morning",h:"Choose your plum day",p:"Neither needs a hotel change.",opts:[
-{n:"A: Atami Plum Garden",d:"Best blooms on 11 Feb, with early, mid and late varieties. Stalls, free amazake, a footbath. 08:30 to 16:00. About 2 hours round trip by shinkansen.",tags:[],q:"Atami Baien",u:"https://tokyocheapo.com/events/atami-plum-festival/"},
-{n:"B: Yushima Tenjin",d:"Stalls, tea, plum wine tasting, shamisen, near Ueno. 2027 dates not confirmed yet.",tags:[],q:"Yushima Tenjin",u:"https://tokyocheapo.com/events/bunkyo-plum-blossom-festival/"},
-{n:"B: Hanegi Park",d:"About 600 trees, music and stalls on weekends, 15 minutes from Shinjuku. 6 to 28 Feb 2027.",tags:[],q:"Hanegi Park",u:"https://tokyocheapo.com/entertainment/outdoors/plum-blossoms-in-tokyo/"}]},
-{t:"Midday",h:"Lunch for Lisa",p:"Bring safe food for Atami, or eat in Tokyo.",opts:[
-{n:"Soranoiro Nippon",d:"Gluten-free and vegan ramen at Tokyo Station. Handy on the way to or from Atami.",tags:["c","b"],q:"Soranoiro Nippon Tokyo Station"}]},
-{t:"19:00",h:"Dinner",p:"Book ahead.",opts:[
-{n:"Faro",d:"Kalindi's vegan tasting menu, if not done on day 1.",tags:["v"],q:"Faro Shiseido Building Ginza",u:"https://guide.michelin.com/rs/en/tokyo-region/tokyo/restaurant/faro-1194154"},
-{n:"Ain Soph Ginza",d:"Plant-based Japanese.",tags:["c","b"],q:"Ain Soph Ginza"}]}]},
-{id:"day-14",tab:"Fri 12 Feb",short:"Shop",where:"Tokyo",title:"Day 14 · Shops and one last craft",lede:"The shopping day, with an optional workshop to take one more handmade thing home.",
-note:"<strong>Last-night treat:</strong> Gluten Free Kushiage Su is open Fridays. Book via TableCheck.",
-steps:[
-{t:"09:00",h:"Coffee",p:"One you haven't tried.",opts:[
-{n:"Bongen Coffee",d:"Ginza backstreets.",tags:["k"],q:"Bongen Coffee Ginza"},
-{n:"Geshary Coffee",d:"Gesha only, Hibiya.",tags:["k"],q:"Geshary Coffee Hibiya"}]},
-{t:"10:00",h:"Shopping",p:"Your list. Ship heavy things home if needed."},
-{t:"14:00",h:"Optional craft workshop",p:"Pick one, all in English.",opts:[
-{n:"Edo kiriko glass cutting at Sokichi",d:"Asakusa, about 90 minutes. Tokyo's own craft.",tags:[],q:"Sokichi Asakusa",u:"https://www.veltra.com/en/a/127048"},
-{n:"Sashiko at canoha",d:"Ogikubo, 2 hours. Leave with materials to keep stitching.",tags:[],q:"canoha Ogikubo",u:"https://www.kkday.com/en/product/558286"},
-{n:"Kintsugi at mon cadeau",d:"Shibuya, take your piece home the same day.",tags:[],q:"mon cadeau Shibuya",u:"https://www.klook.com/activity/187250-kintsugi-workshop-class-in-shibuya"},
-{n:"Woodblock print at Mokuhankan",d:"Asakusa, print your own.",tags:[],q:"Mokuhankan Asakusa",u:"https://en.japantravel.com/tokyo/mokuhankan-ukiyo-e-workshop/17941"}]},
-{t:"19:00",h:"Last dinner",p:"Book ahead.",opts:[
-{n:"Gluten Free Kushiage Su",d:"Whole kitchen gluten-free, six seats, starts 19:00. Seafood-heavy, vegetarian not confirmed.",tags:["d","x"],q:"Gluten Free Kushiage Su Ginza"},
-{n:"Ain Soph Ginza",d:"Works for both of you.",tags:["c","b"],q:"Ain Soph Ginza"}]},
-{t:"21:00",h:"Pack",p:"Weigh bags, keep Lisa's flight snacks in hand luggage."}]},
-{id:"day-15",tab:"Sat 13 Feb",short:"Home",where:"Tokyo to Geneva",title:"Day 15 · Sayonara",lede:"Morning coffee, taxi to Haneda, home the same night.",
-note:"<strong>Check in online</strong> 23 hours before. Confirm the special meals are still on the booking.",
-steps:[
-{t:"08:00",h:"Last coffee and checkout",p:""},
-{t:"09:30",h:"Taxi to Haneda",p:"About 30 to 40 minutes. Aim to be at Terminal 3 by 10:30."},
-{t:"12:35",h:"LH717 Haneda to Frankfurt",p:"Lands Frankfurt T1 at 19:00. 2h 20m to connect."},
-{t:"21:20",h:"LH1222 Frankfurt to Geneva",p:"Lands Geneva T1 at 22:30. Home."}]}
-];
-const tabs=document.getElementById("tabs"),day=document.getElementById("day");
-tabs.innerHTML=DAYS.map(d=>`<button class="tab" role="tab" id="t-${d.id}" aria-controls="day" aria-selected="false" data-id="${d.id}"><b>${d.tab}</b>${d.short}</button>`).join("");
-let done={};try{done=JSON.parse(localStorage.getItem("jp-done")||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem("jp-done",JSON.stringify(done))}catch(e){}};
-const optHTML=o=>`<div class="opt"><h4>${o.n}</h4><p>${o.d}</p>${o.tags.length?`<div class="tags">${o.tags.map(k=>`<span class="tag ${T[k][1]}">${T[k][0]}</span>`).join("")}</div>`:""}<div class="links"><a href="${map(o.q)}" target="_blank" rel="noopener">Map</a>${o.u?`<a href="${o.u}" target="_blank" rel="noopener">Details</a>`:""}</div></div>`;
-function show(id){
-const i=Math.max(0,DAYS.findIndex(d=>d.id===id)),d=DAYS[i];
-for(const b of tabs.children){const on=b.dataset.id===d.id;b.setAttribute("aria-selected",on);if(on)b.scrollIntoView({inline:"nearest",block:"nearest"})}
-const art=document.getElementById("art-"+d.id);
-day.innerHTML=`${art?`<figure class="dayart">${art.innerHTML}</figure>`:""}<div class="dayhead"><p class="where">${d.where}</p><h2>${d.title}</h2><p class="lede">${d.lede}</p></div>
-<div class="note">${d.note}</div>
-<ol class="tl">${d.steps.map((s,j)=>{const k=d.id+"-"+j;return `<li class="step${done[k]?" done":""}" data-k="${k}"><div class="time">${s.t}</div><div class="body"><h3><span>${s.h}</span></h3><p>${s.p}</p>${s.opts?`<details class="opts"${j<99?"":""}><summary>${s.opts.length} options</summary>${s.opts.map(optHTML).join("")}</details>`:""}</div></li>`}).join("")}</ol>
-<div class="pager">${i>0?`<button class="btn" data-go="${DAYS[i-1].id}">Previous day</button>`:"<span></span>"}${i<DAYS.length-1?`<button class="btn" data-go="${DAYS[i+1].id}">Next day</button>`:"<span></span>"}</div>`;
-}
-const go=id=>{if(location.hash!=="#"+id)location.hash=id;else show(id)};
-tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)go(b.dataset.id)});
-day.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b){go(b.dataset.go);window.scrollTo({top:tabs.parentElement.offsetTop,behavior:"smooth"})}});
-day.addEventListener("change",e=>{const c=e.target.closest("input[data-k]");if(!c)return;done[c.dataset.k]=c.checked;save();c.closest(".step").classList.toggle("done",c.checked)});
-window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
-show(location.hash.slice(1)||"day-1");
-}
-</script>
 </body>
 </html>
