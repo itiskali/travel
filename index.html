@@ -6,6 +6,7 @@
 <title>Japan Winter 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -30,28 +31,7 @@
 <main>
 
 <figure class="tripmap" aria-label="Map of Japan with the trip route">
-<div class="map-wrap">
-<img src="assets/japan-map.svg" alt="Map of Japan">
-<svg class="map-overlay" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-<!-- Route: Tokyo → Shibu → Kanazawa → Niseko → Otaru → Tokyo -->
-<path d="M 735 655 L 690 605 L 600 625 L 680 320 L 705 290 L 735 655"
-fill="none" stroke="var(--ver)" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
-<g fill="var(--ver)" stroke="#fff" stroke-width="3.5">
-<circle cx="735" cy="655" r="13"/>
-<circle cx="690" cy="605" r="11"/>
-<circle cx="600" cy="625" r="11"/>
-<circle cx="680" cy="320" r="11"/>
-<circle cx="705" cy="290" r="11"/>
-</g>
-<g font-family="Zen Kaku Gothic New, system-ui, sans-serif" font-size="26" font-weight="700" fill="var(--ink)" stroke="#fff" stroke-width="4" paint-order="stroke">
-<text x="755" y="662">Tokyo</text>
-<text x="620" y="598">Shibu</text>
-<text x="470" y="635">Kanazawa</text>
-<text x="555" y="325">Niseko</text>
-<text x="725" y="287">Otaru</text>
-</g>
-</svg>
-</div>
+<div id="tripmap" class="map-wrap"></div>
 </figure>
 
 <section class="section">
@@ -111,5 +91,30 @@ fill="none" stroke="var(--ver)" stroke-width="5" stroke-dasharray="14 10" stroke
 
 </main>
 <footer>Facts checked 28 Nov 2026. Hours change, so confirm on Instagram or Google before you go.</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+{
+const stops=[
+ {name:"Tokyo",   ll:[35.6762,139.6503], dir:"right"},
+ {name:"Shibu",   ll:[36.7389,138.4233], dir:"top"},
+ {name:"Kanazawa",ll:[36.5613,136.6562], dir:"left"},
+ {name:"Niseko",  ll:[42.8641,140.6983], dir:"bottom"},
+ {name:"Otaru",   ll:[43.1907,141.0024], dir:"right"},
+ {name:"Tokyo",   ll:[35.6762,139.6503], dir:"right"}
+];
+const m=L.map("tripmap",{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+ maxZoom:10,
+ attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(m);
+L.polyline(stops.map(s=>s.ll),{color:"#d4452a",weight:3,dashArray:"8 6",opacity:.9}).addTo(m);
+stops.slice(0,5).forEach(s=>{
+ L.circleMarker(s.ll,{radius:7,color:"#fff",weight:2,fillColor:"#d4452a",fillOpacity:1}).addTo(m)
+  .bindTooltip(s.name,{permanent:true,direction:s.dir,className:"map-label"});
+});
+m.fitBounds(stops.map(s=>s.ll),{padding:[32,32]});
+}
+</script>
 </body>
 </html>
