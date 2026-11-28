@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To do · Japan Winter 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="sitenav"><div class="wrap">
+<a class="brand" href="./">
+<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="var(--ver)"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none"><line x1="16" y1="7.5" x2="16" y2="24.5"/><line x1="7.5" y1="16" x2="24.5" y2="16"/><line x1="10" y1="10" x2="22" y2="22"/><line x1="22" y1="10" x2="10" y2="22"/></g><circle cx="16" cy="16" r="2.2" fill="#fff"/></svg></span>
+<span class="brand-text"><span>Japan Winter</span><span>2027</span></span>
+</a>
+<ul>
+<li><a class="link" href="itinerary.html">Itinerary</a></li>
+<li><a class="link active" href="todo.html">To do</a></li>
+<li><a class="link" href="food.html">Food</a></li>
+<li><a class="link" href="workshops.html">Workshops</a></li>
+<li><a class="link" href="plum.html">Plum</a></li>
+<li><a class="link" href="possibilities.html">Alternatives</a></li>
+</ul>
+</div></div>
+
+<header class="topichero tight"><div class="wrap">
+<p class="kicker">Before you leave, in order</p>
+<h1>To do</h1>
+</div></header>
+
+<main id="todo">
+
+<section class="todo-group">
+<h2>Admin and tickets</h2>
+<ul class="todo-list">
+<li class="todo"><label><input type="checkbox" data-k="lufthansa-meals"><span class="t">Request special meals with Lufthansa</span><span class="d">Gluten-free for Lisa, vegetarian for Kalindi, in Manage booking.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="immigration-qr"><span class="t">Fill out Japan immigration for the QR code</span><span class="d">Pre-arrival on the Visit Japan Web site.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="apr-info"><span class="t">Advance Passenger Information</span><span class="d">Japan requires it — fill in at Lufthansa online check-in.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="checkin"><span class="t">Online check-in</span><span class="d">Opens 23 hours before departure.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="snacks"><span class="t">Pack safe snacks for Lisa</span><span class="d">In case the meals don't come through.</span></label></li>
+</ul>
+</section>
+
+<section class="todo-group">
+<h2>Phone and apps</h2>
+<ul class="todo-list">
+<li class="todo"><label><input type="checkbox" data-k="apps"><span class="t">Download important apps</span><span class="d">Google Maps (offline Japan), Suica wallet, GO / Uber / DiDi for taxis, Google Translate (offline Japanese), the plum / weather app of choice.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="sim"><span class="t">Buy a SIM card or eSIM for Japan</span><span class="d">Order ahead to activate on arrival, or pick up at Haneda.</span></label></li>
+</ul>
+</section>
+
+<section class="todo-group">
+<h2>Tokyo · Ginza arrival (Sat 30 Jan)</h2>
+<ul class="todo-list">
+<li class="todo"><label><input type="checkbox" data-k="ginza-quiet"><span class="t">Ask Solaria Nishitetsu Ginza for a quiet room</span><span class="d">Send a note ahead of check-in.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="ginza-walk"><span class="t">Prepare a Ginza walk itinerary</span><span class="d">The highlights for Day 1: coffee, lunch, a stationery or craft shop, where to drop bags.</span></label></li>
+</ul>
+</section>
+
+<section class="todo-group">
+<h2>Shibu · Masuya (Sun 31 Jan – Mon 1 Feb)</h2>
+<ul class="todo-list">
+<li class="todo"><label><input type="checkbox" data-k="masuya-reply"><span class="t">Reply to Masuya on diets</span><span class="d">They asked about special diets. Ask for dinner and breakfast (celiac-safe for Lisa, vegetarian for Kalindi) and reserve a private onsen slot.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="masuya-shuttle"><span class="t">Ask Masuya about the free shuttle</span><span class="d">Times to Yudanaka Station and to the Jigokudani trailhead.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="jigokudani"><span class="t">Book Jigokudani timed-entry tickets</span><span class="d">Online, new for winter 2026-27. Book before the day.</span></label></li>
+<li class="todo"><label><input type="checkbox" data-k="obuse"><span class="t">Verify Obuse as a stop</span><span class="d">Confirm train times (Nagano to Obuse, Obuse to Yudanaka) and that it still fits the day.</span></label></li>
+</ul>
+</section>
+
+<section class="todo-group">
+<h2>Yamanaka · Kagari Kisshotei (Tue 2 Feb)</h2>
+<ul class="todo-list">
+<li class="todo"><label><input type="checkbox" data-k="kagari-diets"><span class="t">Confirm diets with Kagari Kisshotei</span><span class="d">In writing: celiac-safe dinner and breakfast for Lisa, vegetarian for Kalindi. Ask about a private bath slot too.</span></label></li>
+</ul>
+</section>
+
+</main>
+<footer>Progress saves to this browser only.</footer>
+
+<script>
+{
+let done={};try{done=JSON.parse(localStorage.getItem("jp-todo")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("jp-todo",JSON.stringify(done))}catch(e){}};
+const main=document.getElementById("todo");
+for(const c of main.querySelectorAll("input[data-k]")){
+ if(done[c.dataset.k]){c.checked=true;c.closest(".todo").classList.add("done")}
+}
+main.addEventListener("change",e=>{
+ const c=e.target.closest("input[data-k]");if(!c)return;
+ done[c.dataset.k]=c.checked;save();
+ c.closest(".todo").classList.toggle("done",c.checked);
+});
+}
+</script>
+</body>
+</html>
