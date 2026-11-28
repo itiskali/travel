@@ -127,6 +127,10 @@ footer{color:var(--soft);font-size:13px;text-align:center;padding:0 16px 40px}
 .pill.ok{background:var(--ok);color:var(--card)}
 .pill.warn{background:var(--ver);color:#fff}
 
+/* Trip map (landing) */
+.tripmap{max-width:900px;margin:clamp(16px,3vw,28px) auto 0;padding:0 max(5vw,16px)}
+.tripmap svg{display:block;width:100%;height:auto;border-radius:14px;background:var(--chip)}
+
 /* Landing page */
 .trip-intro{max-width:62ch;margin:24px 0 8px;color:var(--soft);font-size:16.5px;line-height:1.6}
 .placegrid{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:1fr}

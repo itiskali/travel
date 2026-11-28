@@ -20,13 +20,48 @@
 </ul>
 </div></div>
 
-<header class="topichero"><div class="wrap">
-<p class="kicker">29 January – 13 February 2027 · Kalindi and Lisa</p>
-<h1>Japan in winter</h1>
-<p class="lede">Two weeks across three legs: an onsen village under a ski mountain, teahouses and crafts in Kanazawa, powder snow and candlelit canals in Hokkaido, bookended by Ginza. Fifteen days, five places.</p>
+<header class="topichero tight"><div class="wrap">
+<p class="kicker">29 January – 13 February 2027</p>
 </div></header>
 
 <main>
+
+<figure class="tripmap" aria-label="Map of Japan with the trip route">
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="500" fill="var(--chip)"/>
+
+<!-- Honshu (two overlapping rotated ellipses give a bent-island feel) -->
+<ellipse cx="300" cy="420" rx="210" ry="38" fill="var(--line)" transform="rotate(-14 300 420)"/>
+<ellipse cx="520" cy="320" rx="170" ry="32" fill="var(--line)" transform="rotate(-32 520 320)"/>
+<!-- Hokkaido -->
+<ellipse cx="615" cy="140" rx="95" ry="68" fill="var(--line)"/>
+<!-- Kyushu / Shikoku hints -->
+<ellipse cx="120" cy="470" rx="38" ry="22" fill="var(--line)" opacity=".7"/>
+<ellipse cx="195" cy="460" rx="28" ry="15" fill="var(--line)" opacity=".7"/>
+
+<!-- Route: Tokyo → Nozawa → Kanazawa → Niseko → Otaru → Tokyo -->
+<path d="M 505 350 L 455 315 L 395 342 L 590 140 L 625 118 L 505 350"
+      fill="none" stroke="var(--ver)" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<!-- City dots -->
+<g fill="var(--ver)" stroke="#fff" stroke-width="2">
+<circle cx="505" cy="350" r="7"/>
+<circle cx="455" cy="315" r="6"/>
+<circle cx="395" cy="342" r="6"/>
+<circle cx="590" cy="140" r="6"/>
+<circle cx="625" cy="118" r="6"/>
+</g>
+
+<!-- Labels -->
+<g font-family="Zen Kaku Gothic New, system-ui, sans-serif" font-size="14" font-weight="700" fill="var(--ink)">
+<text x="520" y="355">Tokyo</text>
+<text x="400" y="306">Nozawa</text>
+<text x="300" y="347">Kanazawa</text>
+<text x="498" y="145">Niseko</text>
+<text x="640" y="112">Otaru</text>
+</g>
+</svg>
+</figure>
 
 <section class="section">
 <h2>Where we're going</h2>
