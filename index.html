@@ -104,12 +104,13 @@
 <script>
 {
 const stops=[
- {name:"Tokyo",   ll:[35.6762,139.6503], dir:"right"},
- {name:"Shibu",   ll:[36.7389,138.4233], dir:"top"},
- {name:"Kanazawa",ll:[36.5613,136.6562], dir:"left"},
- {name:"Niseko",  ll:[42.8641,140.6983], dir:"bottom"},
- {name:"Otaru",   ll:[43.1907,141.0024], dir:"right"},
- {name:"Tokyo",   ll:[35.6762,139.6503], dir:"right"}
+ {name:"Tokyo",    ll:[35.6762,139.6503], dir:"right"},
+ {name:"Shibu",    ll:[36.7389,138.4233], dir:"top"},
+ {name:"Yamanaka", ll:[36.2369,136.3714], dir:"left"},
+ {name:"Kanazawa", ll:[36.5613,136.6562], dir:"left"},
+ {name:"Niseko",   ll:[42.8641,140.6983], dir:"bottom"},
+ {name:"Otaru",    ll:[43.1907,141.0024], dir:"right"},
+ {name:"Tokyo",    ll:[35.6762,139.6503], dir:"right"}
 ];
 const m=L.map("tripmap",{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
@@ -117,7 +118,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
  attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(m);
 L.polyline(stops.map(s=>s.ll),{color:"#d4452a",weight:3,dashArray:"8 6",opacity:.9}).addTo(m);
-stops.slice(0,5).forEach(s=>{
+stops.slice(0,6).forEach(s=>{
  L.circleMarker(s.ll,{radius:7,color:"#fff",weight:2,fillColor:"#d4452a",fillOpacity:1}).addTo(m)
   .bindTooltip(s.name,{permanent:true,direction:s.dir,className:"map-label"});
 });
