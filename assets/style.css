@@ -34,10 +34,11 @@ a{color:var(--ver)}
 .btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Noto Sans",sans-serif;cursor:pointer}
 .btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--ver);outline-offset:2px}
 
-/* Per-day illustration (itinerary) */
-.dayart{margin:0 0 20px;border-radius:14px;overflow:hidden;background:#101a38;position:relative}
-.dayart svg,.dayart img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
-.dayart figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,16,36,.6);padding:3px 9px;border-radius:20px}
+/* Per-day illustration (itinerary) — small thumb beside the day header */
+.dayart{float:left;width:128px;height:84px;margin:4px 20px 10px 0;border-radius:10px;overflow:hidden;background:#101a38;position:relative;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.dayart svg,.dayart img{display:block;width:100%;height:100%;object-fit:cover}
+.dayart figcaption{display:none}
+@media(max-width:480px){.dayart{width:92px;height:62px;margin:2px 14px 8px 0;border-radius:8px}}
 
 /* Topic page hero (shorter, no gallery) */
 .topichero{background:var(--indigo);color:#f2f4fb;padding:clamp(24px,5vw,56px) max(5vw,16px)}
@@ -66,18 +67,18 @@ main{max-width:900px;margin:0 auto;padding:clamp(20px,4vw,40px) max(5vw,16px) 60
 .dayhead .hotel-lbl{font-weight:700;color:var(--soft);text-transform:uppercase;font-size:11px;letter-spacing:.14em}
 .dayhead .hotel.booked{background:color-mix(in srgb,var(--ok) 22%,var(--chip))}
 .dayhead .hotel.booked .hotel-lbl{color:var(--ok)}
-.note{background:var(--chip);border-radius:12px;padding:12px 14px;margin:18px 0;font-size:15px}
-.note strong{color:var(--ink)}
+.note{background:color-mix(in srgb,var(--ver) 10%,var(--chip));border-left:4px solid var(--ver);border-radius:0 10px 10px 0;padding:14px 18px;margin:22px 0;font-size:15px;clear:left}
+.note strong{color:var(--ver)}
 
 /* Day timeline */
-ol.tl{list-style:none;margin:26px 0 0;padding:0}
-.step{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:22px}
-.step::before{content:"";position:absolute;left:calc(4.6em + 6px);top:10px;bottom:0;width:2px;background:var(--line)}
+ol.tl{list-style:none;margin:28px 0 0;padding:0;clear:left}
+.step{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:0 14px;position:relative;padding-bottom:34px}
+.step::before{content:"";position:absolute;left:calc(4.6em + 10px);top:12px;bottom:0;width:1px;background:var(--line)}
 .step:last-child::before{display:none}
-.time{font:700 19px "Zen Kaku Gothic New",sans-serif;white-space:nowrap;text-align:right;padding-top:1px}
-.body{position:relative;padding-left:20px}
-.body::before{content:"";position:absolute;left:-1px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--card);border:3px solid var(--ver)}
-.step.done .body::before{background:var(--ok);border-color:var(--ok)}
+.time{font:700 19px "Zen Kaku Gothic New",sans-serif;white-space:nowrap;text-align:right;padding-top:1px;color:var(--soft)}
+.body{position:relative;padding-left:22px}
+.body::before{content:"";position:absolute;left:6px;top:10px;width:7px;height:7px;border-radius:50%;background:var(--soft)}
+.step.done .body::before{background:var(--ok)}
 .body h3{font-size:19px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .body p{margin:4px 0 0;color:var(--soft);font-size:15.5px}
 .chk{flex:none;display:inline-flex;align-items:center;gap:6px;font:500 13px "Noto Sans",sans-serif;color:var(--soft);cursor:pointer;min-height:32px}
