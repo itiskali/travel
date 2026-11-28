@@ -15,28 +15,25 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",s
 h1,h2,h3,h4{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
 a{color:var(--ver)}
 
-/* Site nav, on every page */
-.sitenav{background:var(--indigo);color:#f2f4fb;font-size:14.5px;position:relative;z-index:6}
-.sitenav .wrap{max-width:1200px;margin:0 auto;padding:10px max(5vw,16px);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.sitenav .brand{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-weight:700;color:#fff;text-decoration:none;font-size:15px;white-space:nowrap}
-.sitenav ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
-.sitenav a.link{color:#c9d0e6;text-decoration:none;padding:6px 12px;border-radius:18px;display:inline-block;min-height:32px}
-.sitenav a.link:hover{background:rgba(255,255,255,.08);color:#fff}
-.sitenav a.link.active{background:#fff;color:var(--indigo);font-weight:600}
+/* Site nav, on every page — brand as logotype, nav separated from hero */
+.sitenav{background:var(--bg);color:var(--ink);font-size:14.5px;position:relative;z-index:6;border-bottom:1px solid var(--line)}
+.sitenav .wrap{max-width:1200px;margin:0 auto;padding:16px max(5vw,16px);display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.sitenav .brand{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:20px;white-space:nowrap;letter-spacing:.01em;display:inline-flex;align-items:center;gap:12px;line-height:1}
+.sitenav .brand::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--ver);flex:none;display:inline-block}
+.sitenav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+.sitenav a.link{color:var(--soft);text-decoration:none;padding:7px 14px;border-radius:18px;display:inline-block;min-height:32px;font-weight:600}
+.sitenav a.link:hover{background:var(--chip);color:var(--ink)}
+.sitenav a.link.active{background:var(--indigo);color:#fff}
+@media(max-width:600px){.sitenav ul{margin-left:0;width:100%}.sitenav .brand{font-size:18px}}
 
-/* Hero (itinerary page) */
-.top{background:var(--indigo);color:#f2f4fb;padding:clamp(20px,4vw,40px) max(5vw,16px) 0}
-.top h1{font-size:clamp(32px,6vw,48px)}
-.top p{margin:6px 0 18px;color:#c9d0e6}
-.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-width:thin}
-.gal figure{flex:0 0 min(86%,520px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:#101a38;position:relative}
-.gal svg,.gal img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
-.gal figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,16,36,.6);padding:3px 9px;border-radius:20px}
-.galbar{display:flex;gap:8px;align-items:center;padding-bottom:20px;flex-wrap:wrap}
-.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;font:600 15px "Noto Sans",sans-serif;cursor:pointer}
+/* Buttons (pager, etc) */
+.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Noto Sans",sans-serif;cursor:pointer}
 .btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--ver);outline-offset:2px}
-label.btn{display:inline-flex;align-items:center}
-.galbar small{color:#c9d0e6;font-size:13px}
+
+/* Per-day illustration (itinerary) */
+.dayart{margin:0 0 20px;border-radius:14px;overflow:hidden;background:#101a38;position:relative}
+.dayart svg,.dayart img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.dayart figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;background:rgba(10,16,36,.6);padding:3px 9px;border-radius:20px}
 
 /* Topic page hero (shorter, no gallery) */
 .topichero{background:var(--indigo);color:#f2f4fb;padding:clamp(24px,5vw,56px) max(5vw,16px)}
@@ -44,6 +41,9 @@ label.btn{display:inline-flex;align-items:center}
 .topichero .kicker{color:#c9d0e6;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
 .topichero h1{font-size:clamp(30px,5.5vw,44px)}
 .topichero p.lede{color:#c9d0e6;margin:12px 0 0;max-width:62ch}
+.topichero.tight{padding:clamp(14px,2.5vw,22px) max(5vw,16px)}
+.topichero.tight h1{font-size:clamp(22px,3.5vw,30px)}
+.topichero.tight .kicker{margin:0 0 4px}
 
 /* Day tabs (itinerary) */
 nav.daynav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
