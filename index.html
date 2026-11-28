@@ -118,9 +118,11 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
  attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(m);
 L.polyline(stops.map(s=>s.ll),{color:"#d4452a",weight:3,dashArray:"8 6",opacity:.9}).addTo(m);
+const icons={Shibu:"🐵",Kanazawa:"🏯",Niseko:"🎿",Otaru:"🕯️"};
 stops.slice(0,6).forEach(s=>{
+ const label=icons[s.name]?`<span class="ico">${icons[s.name]}</span> ${s.name}`:s.name;
  L.circleMarker(s.ll,{radius:7,color:"#fff",weight:2,fillColor:"#d4452a",fillOpacity:1}).addTo(m)
-  .bindTooltip(s.name,{permanent:true,direction:s.dir,className:"map-label"});
+  .bindTooltip(label,{permanent:true,direction:s.dir,className:"map-label"});
 });
 m.fitBounds(stops.map(s=>s.ll),{padding:[32,32]});
 }
