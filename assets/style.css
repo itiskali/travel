@@ -137,7 +137,11 @@ footer{color:var(--soft);font-size:13px;text-align:center;padding:0 16px 40px}
 
 /* Trip map (landing) */
 .tripmap{max-width:900px;margin:clamp(16px,3vw,28px) auto 0;padding:0 max(5vw,16px)}
-.tripmap svg{display:block;width:100%;height:auto;border-radius:14px;background:var(--chip)}
+.tripmap .map-wrap{position:relative;border-radius:14px;overflow:hidden;background:var(--chip);aspect-ratio:1/1}
+.tripmap img{display:block;width:100%;height:100%;object-fit:contain}
+.tripmap .map-overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme=light]) .tripmap img{filter:invert(.88) hue-rotate(180deg)}}
+:root[data-theme=dark] .tripmap img{filter:invert(.88) hue-rotate(180deg)}
 
 /* Landing page */
 .trip-intro{max-width:62ch;margin:24px 0 8px;color:var(--soft);font-size:16.5px;line-height:1.6}

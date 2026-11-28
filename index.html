@@ -30,81 +30,28 @@
 <main>
 
 <figure class="tripmap" aria-label="Map of Japan with the trip route">
-<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
-<rect width="800" height="500" fill="var(--chip)"/>
-
-<!-- Honshu (curved main island, southwest to northeast) -->
-<path d="M 105 478
-Q 82 455 102 428
-Q 128 418 165 418
-L 230 408
-Q 290 400 345 388
-Q 400 376 445 358
-Q 500 335 545 305
-Q 580 275 605 250
-Q 625 232 643 238
-Q 657 252 646 274
-Q 615 310 565 345
-Q 490 385 410 410
-Q 335 435 265 460
-Q 205 478 160 482
-Q 125 484 105 478 Z"
-fill="var(--line)" stroke="var(--soft)" stroke-width="1.2" opacity=".9"/>
-
-<!-- Hokkaido (upper right blob with Oshima peninsula hint) -->
-<path d="M 522 95
-Q 545 72 585 72
-Q 630 70 668 82
-Q 702 100 712 135
-Q 714 172 690 195
-Q 655 212 615 212
-Q 568 208 535 185
-Q 510 160 512 128
-Q 514 105 522 95 Z
-M 510 190
-Q 500 215 490 230
-Q 500 230 515 220
-Q 520 210 520 200 Z"
-fill="var(--line)" stroke="var(--soft)" stroke-width="1.2" opacity=".9"/>
-
-<!-- Kyushu (small lower-left island) -->
-<path d="M 60 482
-Q 50 468 65 455
-Q 90 450 112 462
-Q 125 475 115 488
-Q 90 498 70 494
-Q 62 492 60 482 Z"
-fill="var(--line)" stroke="var(--soft)" stroke-width="1.2" opacity=".75"/>
-
-<!-- Shikoku (even smaller) -->
-<path d="M 148 492
-Q 158 486 188 490
-Q 208 494 205 500
-L 148 500 Z"
-fill="var(--line)" stroke="var(--soft)" stroke-width="1.2" opacity=".75"/>
-
+<div class="map-wrap">
+<img src="assets/japan-map.svg" alt="Map of Japan">
+<svg class="map-overlay" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
 <!-- Route: Tokyo → Shibu → Kanazawa → Niseko → Otaru → Tokyo -->
-<path d="M 525 340 L 478 318 L 418 345 L 560 172 L 588 148 L 525 340"
-fill="none" stroke="var(--ver)" stroke-width="2.6" stroke-dasharray="7 6" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
-
-<!-- City dots -->
-<g fill="var(--ver)" stroke="#fff" stroke-width="2">
-<circle cx="525" cy="340" r="7"/>
-<circle cx="478" cy="318" r="6"/>
-<circle cx="418" cy="345" r="6"/>
-<circle cx="560" cy="172" r="6"/>
-<circle cx="588" cy="148" r="6"/>
+<path d="M 725 605 L 683 555 L 640 570 L 755 300 L 775 275 L 725 605"
+fill="none" stroke="var(--ver)" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<g fill="var(--ver)" stroke="#fff" stroke-width="3.5">
+<circle cx="725" cy="605" r="13"/>
+<circle cx="683" cy="555" r="11"/>
+<circle cx="640" cy="570" r="11"/>
+<circle cx="755" cy="300" r="11"/>
+<circle cx="775" cy="275" r="11"/>
 </g>
-
-<!-- Labels -->
-<g font-family="Zen Kaku Gothic New, system-ui, sans-serif" font-size="14" font-weight="700" fill="var(--ink)">
-<text x="540" y="344">Tokyo</text>
-<text x="420" y="310">Shibu</text>
-<text x="328" y="350">Kanazawa</text>
-<text x="464" y="176">Niseko</text>
-<text x="602" y="142">Otaru</text>
+<g font-family="Zen Kaku Gothic New, system-ui, sans-serif" font-size="26" font-weight="700" fill="var(--ink)" stroke="#fff" stroke-width="4" paint-order="stroke">
+<text x="745" y="612">Tokyo</text>
+<text x="612" y="548">Shibu</text>
+<text x="508" y="580">Kanazawa</text>
+<text x="625" y="310">Niseko</text>
+<text x="795" y="272">Otaru</text>
 </g>
 </svg>
+</div>
 </figure>
 
 <section class="section">
