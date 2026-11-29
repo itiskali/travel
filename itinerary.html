@@ -278,8 +278,8 @@ ${art?`<figure class="dayart">${art.innerHTML}</figure>`:""}
 <p class="where">${d.where}</p>
 <h2>${d.title}</h2>
 <p class="lede">${d.lede}</p>
-${hotelHTML(d.hotel)}
-<a class="walk-link" href="walk.html#${d.id}">Suggested walk <span aria-hidden="true">→</span></a>
+${d.hotel && d.hotel!=="On the plane" ? hotelHTML(d.hotel) : ""}
+${d.hotel && d.hotel!=="On the plane" ? `<a class="walk-link" href="walk.html#${d.id}">Suggested walk <span aria-hidden="true">→</span></a>` : ""}
 </div>
 </div>
 <ol class="tl">${d.steps.map((s,j)=>{const k=d.id+"-"+j;return `<li class="step${done[k]?" done":""}${s.type?" has-icon":""}" data-k="${k}"><div class="time">${s.t}</div><div class="body"${s.type?` data-type="${s.type}"`:""}><h3><span>${s.h}</span>${s.dur?`<span class="dur">${s.dur}</span>`:""}</h3><p>${s.p}</p>${s.opts?`<details class="opts"><summary>${s.opts.length} options</summary>${s.opts.map(optHTML).join("")}</details>`:""}</div></li>`}).join("")}</ol>
