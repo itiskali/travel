@@ -274,8 +274,13 @@ for(const b of tabs.children){const on=b.dataset.id===d.id;b.setAttribute("aria-
 const art=document.getElementById("art-"+d.id);
 day.innerHTML=`<div class="day-top">
 ${art?`<figure class="dayart">${art.innerHTML}</figure>`:`<div class="dayart placeholder"></div>`}
-<div class="dayhead"><p class="where">${d.where}</p><h2>${d.title}</h2><p class="lede">${d.lede}</p></div>
-<aside class="day-side">${hotelHTML(d.hotel)}<a class="walk-link" href="walk.html#${d.id}">Suggested walk <span aria-hidden="true">→</span></a></aside>
+<div class="dayhead">
+<p class="where">${d.where}</p>
+<h2>${d.title}</h2>
+<p class="lede">${d.lede}</p>
+${hotelHTML(d.hotel)}
+<a class="walk-link" href="walk.html#${d.id}">Suggested walk <span aria-hidden="true">→</span></a>
+</div>
 </div>
 <ol class="tl">${d.steps.map((s,j)=>{const k=d.id+"-"+j;return `<li class="step${done[k]?" done":""}${s.type?" has-icon":""}" data-k="${k}"><div class="time">${s.t}</div><div class="body"${s.type?` data-type="${s.type}"`:""}><h3><span>${s.h}</span>${s.dur?`<span class="dur">${s.dur}</span>`:""}</h3><p>${s.p}</p>${s.opts?`<details class="opts"><summary>${s.opts.length} options</summary>${s.opts.map(optHTML).join("")}</details>`:""}</div></li>`}).join("")}</ol>
 <div class="pager">${i>0?`<button class="btn" data-go="${DAYS[i-1].id}">Previous day</button>`:"<span></span>"}${i<DAYS.length-1?`<button class="btn" data-go="${DAYS[i+1].id}">Next day</button>`:"<span></span>"}</div>`;
