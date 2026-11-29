@@ -36,8 +36,8 @@ a{color:var(--ver)}
 
 /* Per-day header: photo on left, everything else (title, lede, hotel, walk) stacked on the right */
 .day-top{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start;margin:0 0 18px}
+.day-top.no-art{grid-template-columns:1fr;gap:0}
 .dayart{width:260px;height:174px;margin:0;border-radius:12px;overflow:hidden;background:#101a38;position:relative;box-shadow:0 2px 8px rgba(24,34,61,.1)}
-.dayart.placeholder{background:var(--chip);box-shadow:none}
 .dayart svg,.dayart img{display:block;width:100%;height:100%;object-fit:cover}
 .dayart figcaption{display:none}
 .dayhead .hotel{margin-top:14px}

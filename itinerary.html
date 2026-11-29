@@ -272,8 +272,8 @@ function show(id){
 const i=Math.max(0,DAYS.findIndex(d=>d.id===id)),d=DAYS[i];
 for(const b of tabs.children){const on=b.dataset.id===d.id;b.setAttribute("aria-selected",on);if(on)b.scrollIntoView({inline:"nearest",block:"nearest"})}
 const art=document.getElementById("art-"+d.id);
-day.innerHTML=`<div class="day-top">
-${art?`<figure class="dayart">${art.innerHTML}</figure>`:`<div class="dayart placeholder"></div>`}
+day.innerHTML=`<div class="day-top${art?"":" no-art"}">
+${art?`<figure class="dayart">${art.innerHTML}</figure>`:""}
 <div class="dayhead">
 <p class="where">${d.where}</p>
 <h2>${d.title}</h2>
