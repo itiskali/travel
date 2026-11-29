@@ -195,7 +195,10 @@ footer{color:var(--soft);font-size:13px;text-align:center;padding:0 16px 40px}
 .todo-group:first-child{margin-top:8px}
 .todo-group h2{font-size:clamp(20px,3.5vw,24px);color:var(--ink);margin:0 0 12px}
 .todo-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.todo{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.todo{background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative}
+.todo.important{border-left:4px solid var(--ver);background:color-mix(in srgb,var(--ver) 7%,var(--card))}
+.todo.important::before{content:"!!!";position:absolute;top:10px;right:14px;color:var(--ver);font-weight:800;letter-spacing:.06em;font-size:12px}
+.todo.important.done::before{opacity:.35}
 .todo label{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;cursor:pointer;min-height:44px}
 .todo input[type=checkbox]{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ok);cursor:pointer}
 .todo .t{display:block;font-weight:600;color:var(--ink);font-size:16px;line-height:1.35}
